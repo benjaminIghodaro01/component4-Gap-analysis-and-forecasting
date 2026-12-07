@@ -1,0 +1,17 @@
+demand_input: ../Skill-Extraction/output/skill_demand.csv
+demand_sample: sample_data/skill_demand.csv
+supply_input: ../Curriculum-Skills/output/skill_supply.csv
+supply_sample: sample_data/skill_supply.csv
+output_dir: output
+min_region_postings: 200
+min_cell_postings: 10
+min_month_postings: 100
+smoothing_window: 3
+min_trend_points: 6
+trend_alpha: 0.05
+clusters: 4
+forecast:
+  top_skills: 15
+  horizon: 12
+  test_points: 3
+  min_points: 8

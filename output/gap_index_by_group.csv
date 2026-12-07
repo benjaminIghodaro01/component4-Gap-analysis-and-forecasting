@@ -1,0 +1,119 @@
+rsa_region,skill_group,postings,demand_share,weighted_hours,supply_share,gap,region_postings,has_supply_data,small_cell,rank_in_region
+Aberdeen City and Shire,Transversal,15.0,0.23077,16900.0,0.11308,0.11769,42,True,True,1
+Aberdeen City and Shire,Engineering,5.0,0.07692,0.0,0.0,0.07692,42,True,True,2
+Aberdeen City and Shire,Finance,9.0,0.13846,10200.0,0.06825,0.07021,42,True,True,3
+Aberdeen City and Shire,Construction,8.0,0.12308,8833.33,0.05911,0.06397,42,True,True,4
+Aberdeen City and Shire,Management,12.0,0.18462,18233.34,0.122,0.06261,42,True,True,5
+Aberdeen City and Shire,Digital,1.0,0.01538,1800.0,0.01204,0.00334,42,True,True,6
+Aberdeen City and Shire,Logistics,4.0,0.06154,8800.0,0.05888,0.00266,42,True,True,7
+Aberdeen City and Shire,Sales,5.0,0.07692,11200.0,0.07494,0.00198,42,True,True,8
+Aberdeen City and Shire,Social care,0.0,0.0,2400.0,0.01606,-0.01606,42,True,True,9
+Aberdeen City and Shire,Hospitality,2.0,0.03077,18350.0,0.12278,-0.09201,42,True,True,10
+Aberdeen City and Shire,Education,0.0,0.0,18399.989999999998,0.12312,-0.12312,42,True,True,11
+Aberdeen City and Shire,Health,4.0,0.06154,34333.33,0.22973,-0.16819,42,True,True,12
+All Scotland,Logistics,90.0,0.10936,37066.67,0.0185,0.09085,557,True,False,1
+All Scotland,Management,125.0,0.15188,131516.68,0.06566,0.08623,557,True,False,2
+All Scotland,Hospitality,63.0,0.07655,61933.33,0.03092,0.04563,557,True,False,3
+All Scotland,Transversal,137.0,0.16646,246958.33,0.12329,0.04318,557,True,False,4
+All Scotland,Sales,73.0,0.0887,102450.0,0.05115,0.03755,557,True,False,5
+All Scotland,Legal,6.0,0.00729,0.0,0.0,0.00729,557,True,True,6
+All Scotland,Science,19.0,0.02309,31783.33,0.01587,0.00722,557,True,False,7
+All Scotland,Health,68.0,0.08262,200283.33000000002,0.09999,-0.01736,557,True,False,8
+All Scotland,Social care,16.0,0.01944,98450.0,0.04915,-0.02971,557,True,False,9
+All Scotland,Digital,53.0,0.0644,192616.65000000002,0.09616,-0.03176,557,True,False,10
+All Scotland,Education,41.0,0.04982,176500.02,0.08811,-0.0383,557,True,False,11
+All Scotland,Engineering,50.0,0.06075,231233.34,0.11544,-0.05468,557,True,False,12
+All Scotland,Finance,52.0,0.06318,266899.97,0.13324,-0.07006,557,True,False,13
+All Scotland,Construction,30.0,0.03645,225408.33000000002,0.11253,-0.07608,557,True,False,14
+Ayrshire,Health,6.0,0.16667,0.0,0.0,0.16667,26,True,True,1
+Ayrshire,Management,5.0,0.13889,19933.33,0.05884,0.08005,26,True,True,2
+Ayrshire,Logistics,3.0,0.08333,4333.33,0.01279,0.07054,26,True,True,3
+Ayrshire,Transversal,7.0,0.19444,43449.99,0.12825,0.0662,26,True,True,4
+Ayrshire,Hospitality,3.0,0.08333,13266.67,0.03916,0.04418,26,True,True,5
+Ayrshire,Social care,0.0,0.0,3133.33,0.00925,-0.00925,26,True,True,6
+Ayrshire,Education,4.0,0.11111,41600.0,0.12279,-0.01168,26,True,True,7
+Ayrshire,Sales,1.0,0.02778,13800.0,0.04073,-0.01295,26,True,True,8
+Ayrshire,Science,0.0,0.0,6400.0,0.01889,-0.01889,26,True,True,9
+Ayrshire,Construction,3.0,0.08333,40716.67,0.12018,-0.03685,26,True,True,10
+Ayrshire,Digital,0.0,0.0,16733.33,0.04939,-0.04939,26,True,True,11
+Ayrshire,Engineering,4.0,0.11111,66100.0,0.1951,-0.08399,26,True,True,12
+Ayrshire,Finance,0.0,0.0,69333.31,0.20464,-0.20464,26,True,True,13
+Edinburgh and South East Scotland,Management,33.0,0.15865,22466.67,0.0531,0.10555,156,True,True,1
+Edinburgh and South East Scotland,Logistics,23.0,0.11058,11800.0,0.02789,0.08269,156,True,True,2
+Edinburgh and South East Scotland,Hospitality,22.0,0.10577,20400.0,0.04822,0.05755,156,True,True,3
+Edinburgh and South East Scotland,Science,6.0,0.02885,3100.0,0.00733,0.02152,156,True,True,4
+Edinburgh and South East Scotland,Sales,19.0,0.09135,30800.0,0.0728,0.01855,156,True,True,5
+Edinburgh and South East Scotland,Legal,3.0,0.01442,0.0,0.0,0.01442,156,True,True,6
+Edinburgh and South East Scotland,Construction,4.0,0.01923,9066.67,0.02143,-0.0022,156,True,True,7
+Edinburgh and South East Scotland,Transversal,31.0,0.14904,64866.68,0.15331,-0.00427,156,True,True,8
+Edinburgh and South East Scotland,Education,14.0,0.06731,32000.01,0.07563,-0.00832,156,True,True,9
+Edinburgh and South East Scotland,Digital,8.0,0.03846,27066.67,0.06397,-0.02551,156,True,True,10
+Edinburgh and South East Scotland,Health,19.0,0.09135,59000.0,0.13945,-0.0481,156,True,True,11
+Edinburgh and South East Scotland,Social care,5.0,0.02404,34200.0,0.08083,-0.05679,156,True,True,12
+Edinburgh and South East Scotland,Engineering,10.0,0.04808,50433.34,0.1192,-0.07112,156,True,True,13
+Edinburgh and South East Scotland,Finance,11.0,0.05288,57900.01,0.13685,-0.08396,156,True,True,14
+Forth Valley,Transversal,9.0,0.24324,47241.65,0.1353,0.10794,16,True,True,1
+Forth Valley,Hospitality,4.0,0.10811,3300.0,0.00945,0.09866,16,True,True,2
+Forth Valley,Sales,5.0,0.13514,13000.0,0.03723,0.0979,16,True,True,3
+Forth Valley,Health,7.0,0.18919,32466.67,0.09298,0.09621,16,True,True,4
+Forth Valley,Management,5.0,0.13514,14233.33,0.04076,0.09437,16,True,True,5
+Forth Valley,Logistics,3.0,0.08108,6600.0,0.0189,0.06218,16,True,True,6
+Forth Valley,Finance,2.0,0.05405,16533.33,0.04735,0.0067,16,True,True,7
+Forth Valley,Education,1.0,0.02703,8666.66,0.02482,0.00221,16,True,True,8
+Forth Valley,Science,0.0,0.0,7750.0,0.0222,-0.0222,16,True,True,9
+Forth Valley,Social care,0.0,0.0,18200.0,0.05212,-0.05212,16,True,True,10
+Forth Valley,Engineering,1.0,0.02703,41166.66,0.1179,-0.09087,16,True,True,11
+Forth Valley,Construction,0.0,0.0,34525.0,0.09888,-0.09888,16,True,True,12
+Forth Valley,Digital,0.0,0.0,105483.32,0.3021,-0.3021,16,True,True,13
+Glasgow City Region,Digital,41.0,0.12577,0.0,0.0,0.12577,208,True,False,1
+Glasgow City Region,Transversal,54.0,0.16564,10933.33,0.05846,0.10719,208,True,False,2
+Glasgow City Region,Logistics,37.0,0.1135,3266.67,0.01747,0.09603,208,True,False,3
+Glasgow City Region,Management,51.0,0.15644,13300.0,0.07111,0.08533,208,True,False,4
+Glasgow City Region,Finance,26.0,0.07975,0.0,0.0,0.07975,208,True,False,5
+Glasgow City Region,Sales,22.0,0.06748,0.0,0.0,0.06748,208,True,False,6
+Glasgow City Region,Hospitality,17.0,0.05215,1633.33,0.00873,0.04341,208,True,False,7
+Glasgow City Region,Legal,3.0,0.0092,0.0,0.0,0.0092,208,True,True,8
+Glasgow City Region,Science,10.0,0.03067,5333.33,0.02852,0.00216,208,True,False,9
+Glasgow City Region,Health,19.0,0.05828,22050.0,0.11789,-0.05961,208,True,False,10
+Glasgow City Region,Social care,5.0,0.01534,19050.0,0.10185,-0.08652,208,True,True,11
+Glasgow City Region,Construction,5.0,0.01534,23266.66,0.1244,-0.10906,208,True,True,12
+Glasgow City Region,Education,12.0,0.03681,37733.34,0.20175,-0.16494,208,True,False,13
+Glasgow City Region,Engineering,24.0,0.07362,50466.66,0.26983,-0.19621,208,True,False,14
+Highlands and Islands,Education,7.0,0.12281,0.0,0.0,0.12281,45,True,True,1
+Highlands and Islands,Hospitality,7.0,0.12281,0.0,0.0,0.12281,45,True,True,2
+Highlands and Islands,Logistics,6.0,0.10526,0.0,0.0,0.10526,45,True,True,3
+Highlands and Islands,Management,9.0,0.15789,15433.34,0.07297,0.08492,45,True,True,4
+Highlands and Islands,Sales,7.0,0.12281,19250.0,0.09102,0.03179,45,True,True,5
+Highlands and Islands,Health,1.0,0.01754,0.0,0.0,0.01754,45,True,True,6
+Highlands and Islands,Social care,1.0,0.01754,0.0,0.0,0.01754,45,True,True,7
+Highlands and Islands,Science,3.0,0.05263,9200.0,0.0435,0.00913,45,True,True,8
+Highlands and Islands,Engineering,3.0,0.05263,23066.68,0.10906,-0.05643,45,True,True,9
+Highlands and Islands,Transversal,5.0,0.08772,33300.01,0.15745,-0.06973,45,True,True,10
+Highlands and Islands,Construction,5.0,0.08772,39250.0,0.18558,-0.09786,45,True,True,11
+Highlands and Islands,Finance,3.0,0.05263,38600.0,0.18251,-0.12987,45,True,True,12
+Highlands and Islands,Digital,0.0,0.0,33400.0,0.15792,-0.15792,45,True,True,13
+South of Scotland,Sales,7.0,0.25,0.0,0.0,0.25,18,True,True,1
+South of Scotland,Health,4.0,0.14286,0.0,0.0,0.14286,18,True,True,2
+South of Scotland,Hospitality,2.0,0.07143,1133.33,0.0147,0.05673,18,True,True,3
+South of Scotland,Digital,1.0,0.03571,0.0,0.0,0.03571,18,True,True,4
+South of Scotland,Engineering,1.0,0.03571,0.0,0.0,0.03571,18,True,True,5
+South of Scotland,Transversal,6.0,0.21429,14133.34,0.18331,0.03097,18,True,True,6
+South of Scotland,Logistics,1.0,0.03571,2266.67,0.0294,0.00632,18,True,True,7
+South of Scotland,Social care,2.0,0.07143,7066.67,0.09166,-0.02023,18,True,True,8
+South of Scotland,Management,2.0,0.07143,7133.33,0.09252,-0.02109,18,True,True,9
+South of Scotland,Construction,0.0,0.0,18666.67,0.24211,-0.24211,18,True,True,10
+South of Scotland,Education,2.0,0.07143,26700.010000000002,0.3463,-0.27487,18,True,True,11
+Tayside,Logistics,11.0,0.18333,0.0,0.0,0.18333,41,True,True,1
+Tayside,Transversal,10.0,0.16667,16133.33,0.06044,0.10623,41,True,True,2
+Tayside,Hospitality,6.0,0.1,3850.0,0.01442,0.08558,41,True,True,3
+Tayside,Sales,7.0,0.11667,14400.0,0.05394,0.06272,41,True,True,4
+Tayside,Engineering,2.0,0.03333,0.0,0.0,0.03333,41,True,True,5
+Tayside,Digital,2.0,0.03333,8133.33,0.03047,0.00287,41,True,True,6
+Tayside,Social care,3.0,0.05,14400.0,0.05394,-0.00394,41,True,True,7
+Tayside,Management,4.0,0.06667,20783.34,0.07785,-0.01119,41,True,True,8
+Tayside,Education,1.0,0.01667,11400.01,0.0427,-0.02604,41,True,True,9
+Tayside,Health,8.0,0.13333,52433.33,0.19642,-0.06308,41,True,True,10
+Tayside,Construction,5.0,0.08333,51083.33,0.19136,-0.10803,41,True,True,11
+Tayside,Finance,1.0,0.01667,74333.32,0.27845,-0.26179,41,True,True,12
+Unassigned,Management,4.0,0.66667,0.0,0.0,0.66667,5,False,True,1
+Unassigned,Logistics,2.0,0.33333,0.0,0.0,0.33333,5,False,True,2

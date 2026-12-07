@@ -1,0 +1,311 @@
+rsa_region,month,skill,skill_group,postings,region_month_postings,share_of_postings
+Aberdeen City and Shire,2026-10,customer service,Transversal,7,42,0.1667
+Aberdeen City and Shire,2026-10,construction,Construction,6,42,0.1429
+Aberdeen City and Shire,2026-10,operations management,Management,4,42,0.0952
+Aberdeen City and Shire,2026-10,budgeting,Finance,3,42,0.0714
+Aberdeen City and Shire,2026-10,civil engineering,Engineering,3,42,0.0714
+Aberdeen City and Shire,2026-10,drive vehicles,Logistics,3,42,0.0714
+Aberdeen City and Shire,2026-10,leadership,Management,3,42,0.0714
+Aberdeen City and Shire,2026-10,sales techniques,Sales,3,42,0.0714
+Aberdeen City and Shire,2026-10,accounting,Finance,2,42,0.0476
+Aberdeen City and Shire,2026-10,attention to detail,Transversal,2,42,0.0476
+Aberdeen City and Shire,2026-10,financial reporting,Finance,2,42,0.0476
+Aberdeen City and Shire,2026-10,health and safety regulations,Transversal,2,42,0.0476
+Aberdeen City and Shire,2026-10,personal care,Health,2,42,0.0476
+Aberdeen City and Shire,2026-10,project management,Management,2,42,0.0476
+Aberdeen City and Shire,2026-10,retail sales,Sales,2,42,0.0476
+Aberdeen City and Shire,2026-10,HGV driving,Logistics,1,42,0.0238
+Aberdeen City and Shire,2026-10,adaptability,Transversal,1,42,0.0238
+Aberdeen City and Shire,2026-10,bookkeeping,Finance,1,42,0.0238
+Aberdeen City and Shire,2026-10,carpentry,Construction,1,42,0.0238
+Aberdeen City and Shire,2026-10,clinical assessment,Health,1,42,0.0238
+Aberdeen City and Shire,2026-10,cook,Hospitality,1,42,0.0238
+Aberdeen City and Shire,2026-10,data analytics,Digital,1,42,0.0238
+Aberdeen City and Shire,2026-10,hotel management,Hospitality,1,42,0.0238
+Aberdeen City and Shire,2026-10,oil and gas,Engineering,1,42,0.0238
+Aberdeen City and Shire,2026-10,patient care,Health,1,42,0.0238
+Aberdeen City and Shire,2026-10,presentation skills,Transversal,1,42,0.0238
+Aberdeen City and Shire,2026-10,risk management,Finance,1,42,0.0238
+Aberdeen City and Shire,2026-10,site management,Construction,1,42,0.0238
+Aberdeen City and Shire,2026-10,stakeholder management,Management,1,42,0.0238
+Aberdeen City and Shire,2026-10,strategic planning,Management,1,42,0.0238
+Aberdeen City and Shire,2026-10,time management,Transversal,1,42,0.0238
+Aberdeen City and Shire,2026-10,welding,Engineering,1,42,0.0238
+Ayrshire,2026-10,human resources,Management,4,26,0.1538
+Ayrshire,2026-10,customer service,Transversal,3,26,0.1154
+Ayrshire,2026-10,drive vehicles,Logistics,3,26,0.1154
+Ayrshire,2026-10,mental health,Health,3,26,0.1154
+Ayrshire,2026-10,nursing,Health,3,26,0.1154
+Ayrshire,2026-10,teaching,Education,3,26,0.1154
+Ayrshire,2026-10,CSCS card,Construction,2,26,0.0769
+Ayrshire,2026-10,manufacturing operations,Engineering,2,26,0.0769
+Ayrshire,2026-10,administration,Transversal,1,26,0.0385
+Ayrshire,2026-10,childcare,Education,1,26,0.0385
+Ayrshire,2026-10,cleaning,Hospitality,1,26,0.0385
+Ayrshire,2026-10,computer-aided design,Engineering,1,26,0.0385
+Ayrshire,2026-10,food hygiene,Hospitality,1,26,0.0385
+Ayrshire,2026-10,leadership,Management,1,26,0.0385
+Ayrshire,2026-10,problem solving,Transversal,1,26,0.0385
+Ayrshire,2026-10,read engineering drawings,Construction,1,26,0.0385
+Ayrshire,2026-10,retail sales,Sales,1,26,0.0385
+Ayrshire,2026-10,security guard duties,Transversal,1,26,0.0385
+Ayrshire,2026-10,time management,Transversal,1,26,0.0385
+Ayrshire,2026-10,travel services,Hospitality,1,26,0.0385
+Ayrshire,2026-10,welding,Engineering,1,26,0.0385
+Edinburgh and South East Scotland,2026-10,drive vehicles,Logistics,14,156,0.0897
+Edinburgh and South East Scotland,2026-10,customer service,Transversal,13,156,0.0833
+Edinburgh and South East Scotland,2026-10,retail sales,Sales,12,156,0.0769
+Edinburgh and South East Scotland,2026-10,personal care,Health,9,156,0.0577
+Edinburgh and South East Scotland,2026-10,change management,Management,8,156,0.0513
+Edinburgh and South East Scotland,2026-10,travel services,Hospitality,8,156,0.0513
+Edinburgh and South East Scotland,2026-10,childcare,Education,7,156,0.0449
+Edinburgh and South East Scotland,2026-10,serve food and drinks,Hospitality,7,156,0.0449
+Edinburgh and South East Scotland,2026-10,human resources,Management,6,156,0.0385
+Edinburgh and South East Scotland,2026-10,time management,Transversal,6,156,0.0385
+Edinburgh and South East Scotland,2026-10,cook,Hospitality,5,156,0.0321
+Edinburgh and South East Scotland,2026-10,environmental management,Science,5,156,0.0321
+Edinburgh and South East Scotland,2026-10,leadership,Management,5,156,0.0321
+Edinburgh and South East Scotland,2026-10,manufacturing operations,Engineering,5,156,0.0321
+Edinburgh and South East Scotland,2026-10,project management,Management,5,156,0.0321
+Edinburgh and South East Scotland,2026-10,teaching,Education,5,156,0.0321
+Edinburgh and South East Scotland,2026-10,manage staff,Management,4,156,0.0256
+Edinburgh and South East Scotland,2026-10,nursing,Health,4,156,0.0256
+Edinburgh and South East Scotland,2026-10,operations management,Management,4,156,0.0256
+Edinburgh and South East Scotland,2026-10,risk management,Finance,4,156,0.0256
+Edinburgh and South East Scotland,2026-10,sales techniques,Sales,4,156,0.0256
+Edinburgh and South East Scotland,2026-10,HGV driving,Logistics,3,156,0.0192
+Edinburgh and South East Scotland,2026-10,administration,Transversal,3,156,0.0192
+Edinburgh and South East Scotland,2026-10,charity fundraising,Social care,3,156,0.0192
+Edinburgh and South East Scotland,2026-10,clinical assessment,Health,3,156,0.0192
+Edinburgh and South East Scotland,2026-10,supply chain management,Logistics,3,156,0.0192
+Edinburgh and South East Scotland,2026-10,DevOps,Digital,2,156,0.0128
+Edinburgh and South East Scotland,2026-10,Java (computer programming),Digital,2,156,0.0128
+Edinburgh and South East Scotland,2026-10,accounting,Finance,2,156,0.0128
+Edinburgh and South East Scotland,2026-10,attention to detail,Transversal,2,156,0.0128
+Edinburgh and South East Scotland,2026-10,cleaning,Hospitality,2,156,0.0128
+Edinburgh and South East Scotland,2026-10,cloud technologies,Digital,2,156,0.0128
+Edinburgh and South East Scotland,2026-10,financial reporting,Finance,2,156,0.0128
+Edinburgh and South East Scotland,2026-10,legal advice,Legal,2,156,0.0128
+Edinburgh and South East Scotland,2026-10,patient care,Health,2,156,0.0128
+Edinburgh and South East Scotland,2026-10,plumbing,Construction,2,156,0.0128
+Edinburgh and South East Scotland,2026-10,support people with disabilities,Social care,2,156,0.0128
+Edinburgh and South East Scotland,2026-10,teamwork,Transversal,2,156,0.0128
+Edinburgh and South East Scotland,2026-10,warehouse operations,Logistics,2,156,0.0128
+Edinburgh and South East Scotland,2026-10,CRM software,Sales,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,GTCS registration,Education,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,JavaScript,Digital,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,PLC programming,Engineering,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,account management,Sales,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,additional support needs,Education,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,audit,Finance,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,building surveying,Construction,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,communication,Transversal,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,construction,Construction,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,contract management,Legal,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,critical thinking,Transversal,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,electrical engineering,Engineering,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,laboratory techniques,Science,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,lean manufacturing,Engineering,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,maintain electrical equipment,Engineering,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,mental health,Health,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,operate cash register,Sales,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,operate forklift,Logistics,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,payroll,Finance,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,quality assurance,Engineering,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,security guard duties,Transversal,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,software development,Digital,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,strategic planning,Management,1,156,0.0064
+Edinburgh and South East Scotland,2026-10,taxation,Finance,1,156,0.0064
+Forth Valley,2026-10,customer service,Transversal,6,16,0.375
+Forth Valley,2026-10,operations management,Management,3,16,0.1875
+Forth Valley,2026-10,personal care,Health,3,16,0.1875
+Forth Valley,2026-10,sales techniques,Sales,3,16,0.1875
+Forth Valley,2026-10,cook,Hospitality,2,16,0.125
+Forth Valley,2026-10,retail sales,Sales,2,16,0.125
+Forth Valley,2026-10,travel services,Hospitality,2,16,0.125
+Forth Valley,2026-10,warehouse operations,Logistics,2,16,0.125
+Forth Valley,2026-10,accounting,Finance,1,16,0.0625
+Forth Valley,2026-10,childcare,Education,1,16,0.0625
+Forth Valley,2026-10,first aid,Health,1,16,0.0625
+Forth Valley,2026-10,lean manufacturing,Engineering,1,16,0.0625
+Forth Valley,2026-10,manage diary,Transversal,1,16,0.0625
+Forth Valley,2026-10,manage staff,Management,1,16,0.0625
+Forth Valley,2026-10,medication administration,Health,1,16,0.0625
+Forth Valley,2026-10,nursing,Health,1,16,0.0625
+Forth Valley,2026-10,patient care,Health,1,16,0.0625
+Forth Valley,2026-10,risk management,Finance,1,16,0.0625
+Forth Valley,2026-10,strategic planning,Management,1,16,0.0625
+Forth Valley,2026-10,supply chain management,Logistics,1,16,0.0625
+Forth Valley,2026-10,time management,Transversal,1,16,0.0625
+Glasgow City Region,2026-10,customer service,Transversal,23,208,0.1106
+Glasgow City Region,2026-10,drive vehicles,Logistics,16,208,0.0769
+Glasgow City Region,2026-10,retail sales,Sales,15,208,0.0721
+Glasgow City Region,2026-10,HGV driving,Logistics,10,208,0.0481
+Glasgow City Region,2026-10,childcare,Education,10,208,0.0481
+Glasgow City Region,2026-10,leadership,Management,10,208,0.0481
+Glasgow City Region,2026-10,agile project management,Digital,9,208,0.0433
+Glasgow City Region,2026-10,cloud technologies,Digital,9,208,0.0433
+Glasgow City Region,2026-10,risk management,Finance,9,208,0.0433
+Glasgow City Region,2026-10,change management,Management,8,208,0.0385
+Glasgow City Region,2026-10,manufacturing operations,Engineering,8,208,0.0385
+Glasgow City Region,2026-10,nursing,Health,8,208,0.0385
+Glasgow City Region,2026-10,strategic planning,Management,8,208,0.0385
+Glasgow City Region,2026-10,human resources,Management,7,208,0.0337
+Glasgow City Region,2026-10,stakeholder management,Management,7,208,0.0337
+Glasgow City Region,2026-10,warehouse operations,Logistics,7,208,0.0337
+Glasgow City Region,2026-10,accounting,Finance,5,208,0.024
+Glasgow City Region,2026-10,civil engineering,Engineering,5,208,0.024
+Glasgow City Region,2026-10,cook,Hospitality,5,208,0.024
+Glasgow City Region,2026-10,data analytics,Digital,5,208,0.024
+Glasgow City Region,2026-10,food hygiene,Hospitality,5,208,0.024
+Glasgow City Region,2026-10,operations management,Management,5,208,0.024
+Glasgow City Region,2026-10,budgeting,Finance,4,208,0.0192
+Glasgow City Region,2026-10,communication,Transversal,4,208,0.0192
+Glasgow City Region,2026-10,maintain mechanical equipment,Engineering,4,208,0.0192
+Glasgow City Region,2026-10,manage staff,Management,4,208,0.0192
+Glasgow City Region,2026-10,research,Science,4,208,0.0192
+Glasgow City Region,2026-10,time management,Transversal,4,208,0.0192
+Glasgow City Region,2026-10,travel services,Hospitality,4,208,0.0192
+Glasgow City Region,2026-10,DevOps,Digital,3,208,0.0144
+Glasgow City Region,2026-10,JavaScript,Digital,3,208,0.0144
+Glasgow City Region,2026-10,bookkeeping,Finance,3,208,0.0144
+Glasgow City Region,2026-10,clinical assessment,Health,3,208,0.0144
+Glasgow City Region,2026-10,environmental management,Science,3,208,0.0144
+Glasgow City Region,2026-10,health and safety regulations,Transversal,3,208,0.0144
+Glasgow City Region,2026-10,machine learning,Digital,3,208,0.0144
+Glasgow City Region,2026-10,patient care,Health,3,208,0.0144
+Glasgow City Region,2026-10,personal care,Health,3,208,0.0144
+Glasgow City Region,2026-10,problem solving,Transversal,3,208,0.0144
+Glasgow City Region,2026-10,sales techniques,Sales,3,208,0.0144
+Glasgow City Region,2026-10,security guard duties,Transversal,3,208,0.0144
+Glasgow City Region,2026-10,serve food and drinks,Hospitality,3,208,0.0144
+Glasgow City Region,2026-10,software development,Digital,3,208,0.0144
+Glasgow City Region,2026-10,supply chain management,Logistics,3,208,0.0144
+Glasgow City Region,2026-10,work independently,Transversal,3,208,0.0144
+Glasgow City Region,2026-10,CRM software,Sales,2,208,0.0096
+Glasgow City Region,2026-10,administration,Transversal,2,208,0.0096
+Glasgow City Region,2026-10,building surveying,Construction,2,208,0.0096
+Glasgow City Region,2026-10,charity fundraising,Social care,2,208,0.0096
+Glasgow City Region,2026-10,construction,Construction,2,208,0.0096
+Glasgow City Region,2026-10,contract management,Legal,2,208,0.0096
+Glasgow City Region,2026-10,financial reporting,Finance,2,208,0.0096
+Glasgow City Region,2026-10,maintain electrical equipment,Engineering,2,208,0.0096
+Glasgow City Region,2026-10,mental health,Health,2,208,0.0096
+Glasgow City Region,2026-10,merchandising,Sales,2,208,0.0096
+Glasgow City Region,2026-10,project management,Management,2,208,0.0096
+Glasgow City Region,2026-10,social work,Social care,2,208,0.0096
+Glasgow City Region,2026-10,welding,Engineering,2,208,0.0096
+Glasgow City Region,2026-10,HVAC systems,Engineering,1,208,0.0048
+Glasgow City Region,2026-10,Sage accounting software,Finance,1,208,0.0048
+Glasgow City Region,2026-10,adaptability,Transversal,1,208,0.0048
+Glasgow City Region,2026-10,additional support needs,Education,1,208,0.0048
+Glasgow City Region,2026-10,business intelligence,Digital,1,208,0.0048
+Glasgow City Region,2026-10,critical thinking,Transversal,1,208,0.0048
+Glasgow City Region,2026-10,financial analysis,Finance,1,208,0.0048
+Glasgow City Region,2026-10,inventory management,Logistics,1,208,0.0048
+Glasgow City Region,2026-10,laboratory techniques,Science,1,208,0.0048
+Glasgow City Region,2026-10,lean manufacturing,Engineering,1,208,0.0048
+Glasgow City Region,2026-10,legal advice,Legal,1,208,0.0048
+Glasgow City Region,2026-10,manage ICT network,Digital,1,208,0.0048
+Glasgow City Region,2026-10,negotiation,Transversal,1,208,0.0048
+Glasgow City Region,2026-10,provide ICT support,Digital,1,208,0.0048
+Glasgow City Region,2026-10,read engineering drawings,Construction,1,208,0.0048
+Glasgow City Region,2026-10,renewable energy technologies,Engineering,1,208,0.0048
+Glasgow City Region,2026-10,scientific method,Science,1,208,0.0048
+Glasgow City Region,2026-10,statistics,Science,1,208,0.0048
+Glasgow City Region,2026-10,support people with disabilities,Social care,1,208,0.0048
+Glasgow City Region,2026-10,taxation,Finance,1,208,0.0048
+Glasgow City Region,2026-10,teaching,Education,1,208,0.0048
+Glasgow City Region,2026-10,teamwork,Transversal,1,208,0.0048
+Glasgow City Region,2026-10,use Microsoft Office,Digital,1,208,0.0048
+Glasgow City Region,2026-10,use spreadsheets software,Digital,1,208,0.0048
+Glasgow City Region,2026-10,web development,Digital,1,208,0.0048
+Highlands and Islands,2026-10,drive vehicles,Logistics,6,45,0.1333
+Highlands and Islands,2026-10,retail sales,Sales,4,45,0.0889
+Highlands and Islands,2026-10,childcare,Education,3,45,0.0667
+Highlands and Islands,2026-10,cook,Hospitality,3,45,0.0667
+Highlands and Islands,2026-10,environmental management,Science,3,45,0.0667
+Highlands and Islands,2026-10,teaching,Education,3,45,0.0667
+Highlands and Islands,2026-10,construction,Construction,2,45,0.0444
+Highlands and Islands,2026-10,customer service,Transversal,2,45,0.0444
+Highlands and Islands,2026-10,human resources,Management,2,45,0.0444
+Highlands and Islands,2026-10,manage staff,Management,2,45,0.0444
+Highlands and Islands,2026-10,operations management,Management,2,45,0.0444
+Highlands and Islands,2026-10,risk management,Finance,2,45,0.0444
+Highlands and Islands,2026-10,sales techniques,Sales,2,45,0.0444
+Highlands and Islands,2026-10,serve food and drinks,Hospitality,2,45,0.0444
+Highlands and Islands,2026-10,site management,Construction,2,45,0.0444
+Highlands and Islands,2026-10,CSCS card,Construction,1,45,0.0222
+Highlands and Islands,2026-10,PLC programming,Engineering,1,45,0.0222
+Highlands and Islands,2026-10,administration,Transversal,1,45,0.0222
+Highlands and Islands,2026-10,bookkeeping,Finance,1,45,0.0222
+Highlands and Islands,2026-10,charity fundraising,Social care,1,45,0.0222
+Highlands and Islands,2026-10,civil engineering,Engineering,1,45,0.0222
+Highlands and Islands,2026-10,curriculum design,Education,1,45,0.0222
+Highlands and Islands,2026-10,health and safety regulations,Transversal,1,45,0.0222
+Highlands and Islands,2026-10,hotel management,Hospitality,1,45,0.0222
+Highlands and Islands,2026-10,leadership,Management,1,45,0.0222
+Highlands and Islands,2026-10,operate cash register,Sales,1,45,0.0222
+Highlands and Islands,2026-10,patient care,Health,1,45,0.0222
+Highlands and Islands,2026-10,project management,Management,1,45,0.0222
+Highlands and Islands,2026-10,renewable energy technologies,Engineering,1,45,0.0222
+Highlands and Islands,2026-10,strategic planning,Management,1,45,0.0222
+Highlands and Islands,2026-10,time management,Transversal,1,45,0.0222
+Highlands and Islands,2026-10,travel services,Hospitality,1,45,0.0222
+South of Scotland,2026-10,retail sales,Sales,5,18,0.2778
+South of Scotland,2026-10,customer service,Transversal,4,18,0.2222
+South of Scotland,2026-10,personal care,Health,3,18,0.1667
+South of Scotland,2026-10,operate cash register,Sales,2,18,0.1111
+South of Scotland,2026-10,SSSC registration,Social care,1,18,0.0556
+South of Scotland,2026-10,administration,Transversal,1,18,0.0556
+South of Scotland,2026-10,childcare,Education,1,18,0.0556
+South of Scotland,2026-10,communication,Transversal,1,18,0.0556
+South of Scotland,2026-10,cyber security,Digital,1,18,0.0556
+South of Scotland,2026-10,drive vehicles,Logistics,1,18,0.0556
+South of Scotland,2026-10,human resources,Management,1,18,0.0556
+South of Scotland,2026-10,maintain mechanical equipment,Engineering,1,18,0.0556
+South of Scotland,2026-10,manage staff,Management,1,18,0.0556
+South of Scotland,2026-10,patient care,Health,1,18,0.0556
+South of Scotland,2026-10,serve food and drinks,Hospitality,1,18,0.0556
+South of Scotland,2026-10,social work,Social care,1,18,0.0556
+South of Scotland,2026-10,teaching,Education,1,18,0.0556
+South of Scotland,2026-10,travel services,Hospitality,1,18,0.0556
+Tayside,2026-10,customer service,Transversal,7,41,0.1707
+Tayside,2026-10,drive vehicles,Logistics,5,41,0.122
+Tayside,2026-10,retail sales,Sales,5,41,0.122
+Tayside,2026-10,warehouse operations,Logistics,4,41,0.0976
+Tayside,2026-10,cleaning,Hospitality,3,41,0.0732
+Tayside,2026-10,personal care,Health,3,41,0.0732
+Tayside,2026-10,CSCS card,Construction,2,41,0.0488
+Tayside,2026-10,leadership,Management,2,41,0.0488
+Tayside,2026-10,operate forklift,Logistics,2,41,0.0488
+Tayside,2026-10,patient care,Health,2,41,0.0488
+Tayside,2026-10,social work,Social care,2,41,0.0488
+Tayside,2026-10,DevOps,Digital,1,41,0.0244
+Tayside,2026-10,accounting,Finance,1,41,0.0244
+Tayside,2026-10,carpentry,Construction,1,41,0.0244
+Tayside,2026-10,childcare,Education,1,41,0.0244
+Tayside,2026-10,clinical assessment,Health,1,41,0.0244
+Tayside,2026-10,cloud technologies,Digital,1,41,0.0244
+Tayside,2026-10,communication,Transversal,1,41,0.0244
+Tayside,2026-10,computer-aided design,Engineering,1,41,0.0244
+Tayside,2026-10,construction,Construction,1,41,0.0244
+Tayside,2026-10,first aid,Health,1,41,0.0244
+Tayside,2026-10,hotel management,Hospitality,1,41,0.0244
+Tayside,2026-10,manage staff,Management,1,41,0.0244
+Tayside,2026-10,manufacturing operations,Engineering,1,41,0.0244
+Tayside,2026-10,marketing,Sales,1,41,0.0244
+Tayside,2026-10,nursing,Health,1,41,0.0244
+Tayside,2026-10,operations management,Management,1,41,0.0244
+Tayside,2026-10,sales techniques,Sales,1,41,0.0244
+Tayside,2026-10,serve food and drinks,Hospitality,1,41,0.0244
+Tayside,2026-10,site management,Construction,1,41,0.0244
+Tayside,2026-10,support people with disabilities,Social care,1,41,0.0244
+Tayside,2026-10,time management,Transversal,1,41,0.0244
+Tayside,2026-10,travel services,Hospitality,1,41,0.0244
+Unassigned,2026-10,HGV driving,Logistics,1,5,0.2
+Unassigned,2026-10,drive vehicles,Logistics,1,5,0.2
+Unassigned,2026-10,human resources,Management,1,5,0.2
+Unassigned,2026-10,operations management,Management,1,5,0.2
+Unassigned,2026-10,recruitment,Management,1,5,0.2
+Unassigned,2026-10,stakeholder management,Management,1,5,0.2

@@ -1,0 +1,5 @@
+test,result
+tests/test_gap.py::test_gap_is_demand_minus_supply_share,PASSED
+tests/test_gap.py::test_mann_kendall_detects_increase,PASSED
+tests/test_gap.py::test_naive_forecast_and_metrics,PASSED
+tests/test_gap.py::test_run_on_sample,PASSED

@@ -1,0 +1,334 @@
+rsa_region,month,region_month_postings,skill,postings,share
+All Scotland,2026-10,557,CRM software,3.0,0.005385996409335727
+All Scotland,2026-10,557,CSCS card,5.0,0.008976660682226212
+All Scotland,2026-10,557,DevOps,6.0,0.010771992818671455
+All Scotland,2026-10,557,GTCS registration,1.0,0.0017953321364452424
+All Scotland,2026-10,557,HGV driving,15.0,0.026929982046678635
+All Scotland,2026-10,557,HVAC systems,1.0,0.0017953321364452424
+All Scotland,2026-10,557,Java (computer programming),2.0,0.003590664272890485
+All Scotland,2026-10,557,JavaScript,4.0,0.00718132854578097
+All Scotland,2026-10,557,PLC programming,2.0,0.003590664272890485
+All Scotland,2026-10,557,SSSC registration,1.0,0.0017953321364452424
+All Scotland,2026-10,557,Sage accounting software,1.0,0.0017953321364452424
+All Scotland,2026-10,557,account management,1.0,0.0017953321364452424
+All Scotland,2026-10,557,accounting,11.0,0.019748653500897665
+All Scotland,2026-10,557,adaptability,2.0,0.003590664272890485
+All Scotland,2026-10,557,additional support needs,2.0,0.003590664272890485
+All Scotland,2026-10,557,administration,8.0,0.01436265709156194
+All Scotland,2026-10,557,agile project management,9.0,0.01615798922800718
+All Scotland,2026-10,557,attention to detail,4.0,0.00718132854578097
+All Scotland,2026-10,557,audit,1.0,0.0017953321364452424
+All Scotland,2026-10,557,bookkeeping,5.0,0.008976660682226212
+All Scotland,2026-10,557,budgeting,7.0,0.012567324955116697
+All Scotland,2026-10,557,building surveying,3.0,0.005385996409335727
+All Scotland,2026-10,557,business intelligence,1.0,0.0017953321364452424
+All Scotland,2026-10,557,carpentry,2.0,0.003590664272890485
+All Scotland,2026-10,557,change management,16.0,0.02872531418312388
+All Scotland,2026-10,557,charity fundraising,6.0,0.010771992818671455
+All Scotland,2026-10,557,childcare,24.0,0.04308797127468582
+All Scotland,2026-10,557,civil engineering,9.0,0.01615798922800718
+All Scotland,2026-10,557,cleaning,6.0,0.010771992818671455
+All Scotland,2026-10,557,clinical assessment,8.0,0.01436265709156194
+All Scotland,2026-10,557,cloud technologies,12.0,0.02154398563734291
+All Scotland,2026-10,557,communication,11.0,0.019748653500897665
+All Scotland,2026-10,557,computer-aided design,2.0,0.003590664272890485
+All Scotland,2026-10,557,construction,12.0,0.02154398563734291
+All Scotland,2026-10,557,contract management,3.0,0.005385996409335727
+All Scotland,2026-10,557,cook,16.0,0.02872531418312388
+All Scotland,2026-10,557,critical thinking,2.0,0.003590664272890485
+All Scotland,2026-10,557,curriculum design,1.0,0.0017953321364452424
+All Scotland,2026-10,557,customer service,68.0,0.12208258527827648
+All Scotland,2026-10,557,cyber security,1.0,0.0017953321364452424
+All Scotland,2026-10,557,data analytics,6.0,0.010771992818671455
+All Scotland,2026-10,557,drive vehicles,49.0,0.08797127468581688
+All Scotland,2026-10,557,electrical engineering,1.0,0.0017953321364452424
+All Scotland,2026-10,557,environmental management,11.0,0.019748653500897665
+All Scotland,2026-10,557,financial analysis,1.0,0.0017953321364452424
+All Scotland,2026-10,557,financial reporting,6.0,0.010771992818671455
+All Scotland,2026-10,557,first aid,2.0,0.003590664272890485
+All Scotland,2026-10,557,food hygiene,6.0,0.010771992818671455
+All Scotland,2026-10,557,health and safety regulations,6.0,0.010771992818671455
+All Scotland,2026-10,557,hotel management,3.0,0.005385996409335727
+All Scotland,2026-10,557,human resources,21.0,0.03770197486535009
+All Scotland,2026-10,557,inventory management,1.0,0.0017953321364452424
+All Scotland,2026-10,557,laboratory techniques,2.0,0.003590664272890485
+All Scotland,2026-10,557,leadership,22.0,0.03949730700179533
+All Scotland,2026-10,557,lean manufacturing,3.0,0.005385996409335727
+All Scotland,2026-10,557,legal advice,3.0,0.005385996409335727
+All Scotland,2026-10,557,machine learning,3.0,0.005385996409335727
+All Scotland,2026-10,557,maintain electrical equipment,3.0,0.005385996409335727
+All Scotland,2026-10,557,maintain mechanical equipment,5.0,0.008976660682226212
+All Scotland,2026-10,557,manage ICT network,1.0,0.0017953321364452424
+All Scotland,2026-10,557,manage diary,1.0,0.0017953321364452424
+All Scotland,2026-10,557,manage staff,13.0,0.02333931777378815
+All Scotland,2026-10,557,manufacturing operations,16.0,0.02872531418312388
+All Scotland,2026-10,557,marketing,1.0,0.0017953321364452424
+All Scotland,2026-10,557,medication administration,1.0,0.0017953321364452424
+All Scotland,2026-10,557,mental health,6.0,0.010771992818671455
+All Scotland,2026-10,557,merchandising,2.0,0.003590664272890485
+All Scotland,2026-10,557,negotiation,1.0,0.0017953321364452424
+All Scotland,2026-10,557,nursing,17.0,0.03052064631956912
+All Scotland,2026-10,557,oil and gas,1.0,0.0017953321364452424
+All Scotland,2026-10,557,operate cash register,4.0,0.00718132854578097
+All Scotland,2026-10,557,operate forklift,3.0,0.005385996409335727
+All Scotland,2026-10,557,operations management,20.0,0.03590664272890485
+All Scotland,2026-10,557,patient care,11.0,0.019748653500897665
+All Scotland,2026-10,557,payroll,1.0,0.0017953321364452424
+All Scotland,2026-10,557,personal care,23.0,0.04129263913824058
+All Scotland,2026-10,557,plumbing,2.0,0.003590664272890485
+All Scotland,2026-10,557,presentation skills,1.0,0.0017953321364452424
+All Scotland,2026-10,557,problem solving,4.0,0.00718132854578097
+All Scotland,2026-10,557,project management,11.0,0.019748653500897665
+All Scotland,2026-10,557,provide ICT support,1.0,0.0017953321364452424
+All Scotland,2026-10,557,quality assurance,1.0,0.0017953321364452424
+All Scotland,2026-10,557,read engineering drawings,2.0,0.003590664272890485
+All Scotland,2026-10,557,recruitment,1.0,0.0017953321364452424
+All Scotland,2026-10,557,renewable energy technologies,2.0,0.003590664272890485
+All Scotland,2026-10,557,research,4.0,0.00718132854578097
+All Scotland,2026-10,557,retail sales,46.0,0.08258527827648116
+All Scotland,2026-10,557,risk management,17.0,0.03052064631956912
+All Scotland,2026-10,557,sales techniques,16.0,0.02872531418312388
+All Scotland,2026-10,557,scientific method,1.0,0.0017953321364452424
+All Scotland,2026-10,557,security guard duties,5.0,0.008976660682226212
+All Scotland,2026-10,557,serve food and drinks,14.0,0.025134649910233394
+All Scotland,2026-10,557,site management,4.0,0.00718132854578097
+All Scotland,2026-10,557,social work,5.0,0.008976660682226212
+All Scotland,2026-10,557,software development,4.0,0.00718132854578097
+All Scotland,2026-10,557,stakeholder management,9.0,0.01615798922800718
+All Scotland,2026-10,557,statistics,1.0,0.0017953321364452424
+All Scotland,2026-10,557,strategic planning,12.0,0.02154398563734291
+All Scotland,2026-10,557,supply chain management,7.0,0.012567324955116697
+All Scotland,2026-10,557,support people with disabilities,4.0,0.00718132854578097
+All Scotland,2026-10,557,taxation,2.0,0.003590664272890485
+All Scotland,2026-10,557,teaching,13.0,0.02333931777378815
+All Scotland,2026-10,557,teamwork,3.0,0.005385996409335727
+All Scotland,2026-10,557,time management,15.0,0.026929982046678635
+All Scotland,2026-10,557,travel services,18.0,0.03231597845601436
+All Scotland,2026-10,557,use Microsoft Office,1.0,0.0017953321364452424
+All Scotland,2026-10,557,use spreadsheets software,1.0,0.0017953321364452424
+All Scotland,2026-10,557,warehouse operations,15.0,0.026929982046678635
+All Scotland,2026-10,557,web development,1.0,0.0017953321364452424
+All Scotland,2026-10,557,welding,4.0,0.00718132854578097
+All Scotland,2026-10,557,work independently,6.0,0.010771992818671455
+Edinburgh and South East Scotland,2026-10,156,CRM software,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,CSCS card,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,DevOps,2.0,0.01282051282051282
+Edinburgh and South East Scotland,2026-10,156,GTCS registration,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,HGV driving,3.0,0.019230769230769232
+Edinburgh and South East Scotland,2026-10,156,HVAC systems,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,Java (computer programming),2.0,0.01282051282051282
+Edinburgh and South East Scotland,2026-10,156,JavaScript,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,PLC programming,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,SSSC registration,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,Sage accounting software,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,account management,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,accounting,2.0,0.01282051282051282
+Edinburgh and South East Scotland,2026-10,156,adaptability,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,additional support needs,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,administration,3.0,0.019230769230769232
+Edinburgh and South East Scotland,2026-10,156,agile project management,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,attention to detail,2.0,0.01282051282051282
+Edinburgh and South East Scotland,2026-10,156,audit,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,bookkeeping,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,budgeting,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,building surveying,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,business intelligence,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,carpentry,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,change management,8.0,0.05128205128205128
+Edinburgh and South East Scotland,2026-10,156,charity fundraising,3.0,0.019230769230769232
+Edinburgh and South East Scotland,2026-10,156,childcare,7.0,0.04487179487179487
+Edinburgh and South East Scotland,2026-10,156,civil engineering,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,cleaning,2.0,0.01282051282051282
+Edinburgh and South East Scotland,2026-10,156,clinical assessment,3.0,0.019230769230769232
+Edinburgh and South East Scotland,2026-10,156,cloud technologies,2.0,0.01282051282051282
+Edinburgh and South East Scotland,2026-10,156,communication,2.0,0.01282051282051282
+Edinburgh and South East Scotland,2026-10,156,computer-aided design,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,construction,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,contract management,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,cook,5.0,0.03205128205128205
+Edinburgh and South East Scotland,2026-10,156,critical thinking,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,curriculum design,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,customer service,14.0,0.08974358974358974
+Edinburgh and South East Scotland,2026-10,156,cyber security,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,data analytics,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,drive vehicles,14.0,0.08974358974358974
+Edinburgh and South East Scotland,2026-10,156,electrical engineering,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,environmental management,5.0,0.03205128205128205
+Edinburgh and South East Scotland,2026-10,156,financial analysis,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,financial reporting,2.0,0.01282051282051282
+Edinburgh and South East Scotland,2026-10,156,first aid,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,food hygiene,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,health and safety regulations,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,hotel management,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,human resources,6.0,0.038461538461538464
+Edinburgh and South East Scotland,2026-10,156,inventory management,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,laboratory techniques,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,leadership,5.0,0.03205128205128205
+Edinburgh and South East Scotland,2026-10,156,lean manufacturing,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,legal advice,2.0,0.01282051282051282
+Edinburgh and South East Scotland,2026-10,156,machine learning,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,maintain electrical equipment,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,maintain mechanical equipment,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,manage ICT network,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,manage diary,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,manage staff,4.0,0.02564102564102564
+Edinburgh and South East Scotland,2026-10,156,manufacturing operations,5.0,0.03205128205128205
+Edinburgh and South East Scotland,2026-10,156,marketing,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,medication administration,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,mental health,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,merchandising,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,negotiation,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,nursing,4.0,0.02564102564102564
+Edinburgh and South East Scotland,2026-10,156,oil and gas,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,operate cash register,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,operate forklift,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,operations management,4.0,0.02564102564102564
+Edinburgh and South East Scotland,2026-10,156,patient care,2.0,0.01282051282051282
+Edinburgh and South East Scotland,2026-10,156,payroll,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,personal care,9.0,0.057692307692307696
+Edinburgh and South East Scotland,2026-10,156,plumbing,2.0,0.01282051282051282
+Edinburgh and South East Scotland,2026-10,156,presentation skills,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,problem solving,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,project management,5.0,0.03205128205128205
+Edinburgh and South East Scotland,2026-10,156,provide ICT support,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,quality assurance,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,read engineering drawings,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,recruitment,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,renewable energy technologies,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,research,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,retail sales,12.0,0.07692307692307693
+Edinburgh and South East Scotland,2026-10,156,risk management,4.0,0.02564102564102564
+Edinburgh and South East Scotland,2026-10,156,sales techniques,4.0,0.02564102564102564
+Edinburgh and South East Scotland,2026-10,156,scientific method,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,security guard duties,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,serve food and drinks,7.0,0.04487179487179487
+Edinburgh and South East Scotland,2026-10,156,site management,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,social work,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,software development,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,stakeholder management,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,statistics,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,strategic planning,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,supply chain management,3.0,0.019230769230769232
+Edinburgh and South East Scotland,2026-10,156,support people with disabilities,2.0,0.01282051282051282
+Edinburgh and South East Scotland,2026-10,156,taxation,1.0,0.00641025641025641
+Edinburgh and South East Scotland,2026-10,156,teaching,5.0,0.03205128205128205
+Edinburgh and South East Scotland,2026-10,156,teamwork,2.0,0.01282051282051282
+Edinburgh and South East Scotland,2026-10,156,time management,6.0,0.038461538461538464
+Edinburgh and South East Scotland,2026-10,156,travel services,8.0,0.05128205128205128
+Edinburgh and South East Scotland,2026-10,156,use Microsoft Office,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,use spreadsheets software,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,warehouse operations,2.0,0.01282051282051282
+Edinburgh and South East Scotland,2026-10,156,web development,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,welding,0.0,0.0
+Edinburgh and South East Scotland,2026-10,156,work independently,0.0,0.0
+Glasgow City Region,2026-10,208,CRM software,2.0,0.009615384615384616
+Glasgow City Region,2026-10,208,CSCS card,0.0,0.0
+Glasgow City Region,2026-10,208,DevOps,3.0,0.014423076923076924
+Glasgow City Region,2026-10,208,GTCS registration,0.0,0.0
+Glasgow City Region,2026-10,208,HGV driving,10.0,0.04807692307692308
+Glasgow City Region,2026-10,208,HVAC systems,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,Java (computer programming),0.0,0.0
+Glasgow City Region,2026-10,208,JavaScript,3.0,0.014423076923076924
+Glasgow City Region,2026-10,208,PLC programming,0.0,0.0
+Glasgow City Region,2026-10,208,SSSC registration,0.0,0.0
+Glasgow City Region,2026-10,208,Sage accounting software,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,account management,0.0,0.0
+Glasgow City Region,2026-10,208,accounting,5.0,0.02403846153846154
+Glasgow City Region,2026-10,208,adaptability,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,additional support needs,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,administration,2.0,0.009615384615384616
+Glasgow City Region,2026-10,208,agile project management,9.0,0.04326923076923077
+Glasgow City Region,2026-10,208,attention to detail,0.0,0.0
+Glasgow City Region,2026-10,208,audit,0.0,0.0
+Glasgow City Region,2026-10,208,bookkeeping,3.0,0.014423076923076924
+Glasgow City Region,2026-10,208,budgeting,4.0,0.019230769230769232
+Glasgow City Region,2026-10,208,building surveying,2.0,0.009615384615384616
+Glasgow City Region,2026-10,208,business intelligence,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,carpentry,0.0,0.0
+Glasgow City Region,2026-10,208,change management,8.0,0.038461538461538464
+Glasgow City Region,2026-10,208,charity fundraising,2.0,0.009615384615384616
+Glasgow City Region,2026-10,208,childcare,10.0,0.04807692307692308
+Glasgow City Region,2026-10,208,civil engineering,5.0,0.02403846153846154
+Glasgow City Region,2026-10,208,cleaning,0.0,0.0
+Glasgow City Region,2026-10,208,clinical assessment,3.0,0.014423076923076924
+Glasgow City Region,2026-10,208,cloud technologies,9.0,0.04326923076923077
+Glasgow City Region,2026-10,208,communication,6.0,0.028846153846153848
+Glasgow City Region,2026-10,208,computer-aided design,0.0,0.0
+Glasgow City Region,2026-10,208,construction,2.0,0.009615384615384616
+Glasgow City Region,2026-10,208,contract management,2.0,0.009615384615384616
+Glasgow City Region,2026-10,208,cook,5.0,0.02403846153846154
+Glasgow City Region,2026-10,208,critical thinking,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,curriculum design,0.0,0.0
+Glasgow City Region,2026-10,208,customer service,24.0,0.11538461538461539
+Glasgow City Region,2026-10,208,cyber security,0.0,0.0
+Glasgow City Region,2026-10,208,data analytics,5.0,0.02403846153846154
+Glasgow City Region,2026-10,208,drive vehicles,16.0,0.07692307692307693
+Glasgow City Region,2026-10,208,electrical engineering,0.0,0.0
+Glasgow City Region,2026-10,208,environmental management,3.0,0.014423076923076924
+Glasgow City Region,2026-10,208,financial analysis,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,financial reporting,2.0,0.009615384615384616
+Glasgow City Region,2026-10,208,first aid,0.0,0.0
+Glasgow City Region,2026-10,208,food hygiene,5.0,0.02403846153846154
+Glasgow City Region,2026-10,208,health and safety regulations,3.0,0.014423076923076924
+Glasgow City Region,2026-10,208,hotel management,0.0,0.0
+Glasgow City Region,2026-10,208,human resources,7.0,0.03365384615384615
+Glasgow City Region,2026-10,208,inventory management,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,laboratory techniques,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,leadership,10.0,0.04807692307692308
+Glasgow City Region,2026-10,208,lean manufacturing,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,legal advice,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,machine learning,3.0,0.014423076923076924
+Glasgow City Region,2026-10,208,maintain electrical equipment,2.0,0.009615384615384616
+Glasgow City Region,2026-10,208,maintain mechanical equipment,4.0,0.019230769230769232
+Glasgow City Region,2026-10,208,manage ICT network,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,manage diary,0.0,0.0
+Glasgow City Region,2026-10,208,manage staff,4.0,0.019230769230769232
+Glasgow City Region,2026-10,208,manufacturing operations,8.0,0.038461538461538464
+Glasgow City Region,2026-10,208,marketing,0.0,0.0
+Glasgow City Region,2026-10,208,medication administration,0.0,0.0
+Glasgow City Region,2026-10,208,mental health,2.0,0.009615384615384616
+Glasgow City Region,2026-10,208,merchandising,2.0,0.009615384615384616
+Glasgow City Region,2026-10,208,negotiation,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,nursing,8.0,0.038461538461538464
+Glasgow City Region,2026-10,208,oil and gas,0.0,0.0
+Glasgow City Region,2026-10,208,operate cash register,0.0,0.0
+Glasgow City Region,2026-10,208,operate forklift,0.0,0.0
+Glasgow City Region,2026-10,208,operations management,5.0,0.02403846153846154
+Glasgow City Region,2026-10,208,patient care,3.0,0.014423076923076924
+Glasgow City Region,2026-10,208,payroll,0.0,0.0
+Glasgow City Region,2026-10,208,personal care,3.0,0.014423076923076924
+Glasgow City Region,2026-10,208,plumbing,0.0,0.0
+Glasgow City Region,2026-10,208,presentation skills,0.0,0.0
+Glasgow City Region,2026-10,208,problem solving,3.0,0.014423076923076924
+Glasgow City Region,2026-10,208,project management,2.0,0.009615384615384616
+Glasgow City Region,2026-10,208,provide ICT support,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,quality assurance,0.0,0.0
+Glasgow City Region,2026-10,208,read engineering drawings,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,recruitment,0.0,0.0
+Glasgow City Region,2026-10,208,renewable energy technologies,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,research,4.0,0.019230769230769232
+Glasgow City Region,2026-10,208,retail sales,15.0,0.07211538461538461
+Glasgow City Region,2026-10,208,risk management,9.0,0.04326923076923077
+Glasgow City Region,2026-10,208,sales techniques,3.0,0.014423076923076924
+Glasgow City Region,2026-10,208,scientific method,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,security guard duties,3.0,0.014423076923076924
+Glasgow City Region,2026-10,208,serve food and drinks,3.0,0.014423076923076924
+Glasgow City Region,2026-10,208,site management,0.0,0.0
+Glasgow City Region,2026-10,208,social work,2.0,0.009615384615384616
+Glasgow City Region,2026-10,208,software development,3.0,0.014423076923076924
+Glasgow City Region,2026-10,208,stakeholder management,7.0,0.03365384615384615
+Glasgow City Region,2026-10,208,statistics,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,strategic planning,8.0,0.038461538461538464
+Glasgow City Region,2026-10,208,supply chain management,3.0,0.014423076923076924
+Glasgow City Region,2026-10,208,support people with disabilities,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,taxation,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,teaching,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,teamwork,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,time management,4.0,0.019230769230769232
+Glasgow City Region,2026-10,208,travel services,4.0,0.019230769230769232
+Glasgow City Region,2026-10,208,use Microsoft Office,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,use spreadsheets software,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,warehouse operations,7.0,0.03365384615384615
+Glasgow City Region,2026-10,208,web development,1.0,0.004807692307692308
+Glasgow City Region,2026-10,208,welding,2.0,0.009615384615384616
+Glasgow City Region,2026-10,208,work independently,5.0,0.02403846153846154

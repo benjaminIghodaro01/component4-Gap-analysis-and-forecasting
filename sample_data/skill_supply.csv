@@ -1,0 +1,557 @@
+rsa_region,year,skill,skill_group,weighted_hours,modules,share
+Aberdeen City and Shire,2025,manage staff,Management,18766.67,2,0.13619
+Aberdeen City and Shire,2025,childcare,Education,14400.0,1,0.1045
+Aberdeen City and Shire,2025,customer service,Transversal,10200.0,1,0.07402
+Aberdeen City and Shire,2025,serve food and drinks,Hospitality,10200.0,1,0.07402
+Aberdeen City and Shire,2025,hotel management,Hospitality,9383.33,2,0.06809
+Aberdeen City and Shire,2025,operations management,Management,9383.33,2,0.06809
+Aberdeen City and Shire,2025,additional support needs,Education,7200.0,1,0.05225
+Aberdeen City and Shire,2025,inventory management,Logistics,4866.67,1,0.03532
+Aberdeen City and Shire,2025,marketing,Sales,4666.67,1,0.03387
+Aberdeen City and Shire,2025,building surveying,Construction,4600.0,1,0.03338
+Aberdeen City and Shire,2025,site management,Construction,4600.0,1,0.03338
+Aberdeen City and Shire,2025,infection control,Health,3800.0,1,0.02758
+Aberdeen City and Shire,2025,patient care,Health,3800.0,1,0.02758
+Aberdeen City and Shire,2025,negotiation,Transversal,2333.33,1,0.01693
+Aberdeen City and Shire,2025,presentation skills,Transversal,2333.33,1,0.01693
+Aberdeen City and Shire,2025,sales techniques,Sales,2333.33,1,0.01693
+Aberdeen City and Shire,2025,stakeholder management,Management,2333.33,1,0.01693
+Aberdeen City and Shire,2025,critical thinking,Transversal,2000.0,1,0.01451
+Aberdeen City and Shire,2025,interpersonal skills,Transversal,2000.0,1,0.01451
+Aberdeen City and Shire,2025,social work,Social care,2000.0,1,0.01451
+Aberdeen City and Shire,2025,attention to detail,Transversal,1600.0,1,0.01161
+Aberdeen City and Shire,2025,bookkeeping,Finance,1600.0,1,0.01161
+Aberdeen City and Shire,2025,use spreadsheets software,Digital,1600.0,1,0.01161
+Aberdeen City and Shire,2025,cook,Hospitality,1500.0,1,0.01089
+Aberdeen City and Shire,2025,food hygiene,Hospitality,1500.0,1,0.01089
+Aberdeen City and Shire,2025,Sage accounting software,Finance,1466.67,1,0.01064
+Aberdeen City and Shire,2025,budgeting,Finance,1466.67,1,0.01064
+Aberdeen City and Shire,2025,financial reporting,Finance,1466.67,1,0.01064
+Aberdeen City and Shire,2025,first aid,Health,1466.67,1,0.01064
+Aberdeen City and Shire,2025,mental health,Health,1466.67,1,0.01064
+Aberdeen City and Shire,2025,leadership,Management,733.33,1,0.00532
+Aberdeen City and Shire,2025,nursing,Health,733.33,1,0.00532
+Aberdeen City and Shire,2026,childcare,Education,12266.66,1,0.08208
+Aberdeen City and Shire,2026,patient care,Health,10800.0,1,0.07226
+Aberdeen City and Shire,2026,inventory management,Logistics,8800.0,2,0.05888
+Aberdeen City and Shire,2026,manage staff,Management,8800.0,2,0.05888
+Aberdeen City and Shire,2026,infection control,Health,7200.0,1,0.04818
+Aberdeen City and Shire,2026,first aid,Health,6533.33,1,0.04372
+Aberdeen City and Shire,2026,mental health,Health,6533.33,1,0.04372
+Aberdeen City and Shire,2026,additional support needs,Education,6133.33,1,0.04104
+Aberdeen City and Shire,2026,leadership,Management,5033.34,2,0.03368
+Aberdeen City and Shire,2026,cook,Hospitality,4750.0,1,0.03178
+Aberdeen City and Shire,2026,food hygiene,Hospitality,4750.0,1,0.03178
+Aberdeen City and Shire,2026,marketing,Sales,4500.0,1,0.03011
+Aberdeen City and Shire,2026,customer service,Transversal,4450.0,1,0.02978
+Aberdeen City and Shire,2026,operate cash register,Sales,4450.0,1,0.02978
+Aberdeen City and Shire,2026,serve food and drinks,Hospitality,4450.0,1,0.02978
+Aberdeen City and Shire,2026,hotel management,Hospitality,4400.0,2,0.02944
+Aberdeen City and Shire,2026,operations management,Management,4400.0,2,0.02944
+Aberdeen City and Shire,2026,budgeting,Finance,4200.0,1,0.0281
+Aberdeen City and Shire,2026,financial reporting,Finance,4200.0,1,0.0281
+Aberdeen City and Shire,2026,communication,Transversal,3600.0,1,0.02409
+Aberdeen City and Shire,2026,building surveying,Construction,3533.33,1,0.02364
+Aberdeen City and Shire,2026,site management,Construction,3533.33,1,0.02364
+Aberdeen City and Shire,2026,nursing,Health,3266.67,1,0.02186
+Aberdeen City and Shire,2026,critical thinking,Transversal,2400.0,1,0.01606
+Aberdeen City and Shire,2026,interpersonal skills,Transversal,2400.0,1,0.01606
+Aberdeen City and Shire,2026,social work,Social care,2400.0,1,0.01606
+Aberdeen City and Shire,2026,negotiation,Transversal,2250.0,1,0.01506
+Aberdeen City and Shire,2026,sales techniques,Sales,2250.0,1,0.01506
+Aberdeen City and Shire,2026,attention to detail,Transversal,1800.0,1,0.01204
+Aberdeen City and Shire,2026,bookkeeping,Finance,1800.0,1,0.01204
+Aberdeen City and Shire,2026,use spreadsheets software,Digital,1800.0,1,0.01204
+Aberdeen City and Shire,2026,construction,Construction,1766.67,1,0.01182
+Ayrshire,2025,electrical engineering,Engineering,27466.66,2,0.0905
+Ayrshire,2025,childcare,Education,18600.0,1,0.06129
+Ayrshire,2025,financial reporting,Finance,14966.67,3,0.04931
+Ayrshire,2025,marketing,Sales,14200.0,2,0.04679
+Ayrshire,2025,problem solving,Transversal,13733.33,2,0.04525
+Ayrshire,2025,lean manufacturing,Engineering,11900.0,2,0.03921
+Ayrshire,2025,maintain mechanical equipment,Engineering,11900.0,2,0.03921
+Ayrshire,2025,read engineering drawings,Construction,11741.67,3,0.03869
+Ayrshire,2025,computer-aided design,Engineering,9866.67,2,0.03251
+Ayrshire,2025,health and safety regulations,Transversal,9866.67,2,0.03251
+Ayrshire,2025,plumbing,Construction,9600.0,1,0.03163
+Ayrshire,2025,budgeting,Finance,8766.67,2,0.02889
+Ayrshire,2025,attention to detail,Transversal,8533.34,2,0.02812
+Ayrshire,2025,bookkeeping,Finance,8533.34,2,0.02812
+Ayrshire,2025,use spreadsheets software,Digital,8533.34,2,0.02812
+Ayrshire,2025,PLC programming,Engineering,8000.0,1,0.02636
+Ayrshire,2025,curriculum design,Education,7500.0,1,0.02471
+Ayrshire,2025,negotiation,Transversal,7100.0,2,0.02339
+Ayrshire,2025,presentation skills,Transversal,7100.0,2,0.02339
+Ayrshire,2025,sales techniques,Sales,7100.0,2,0.02339
+Ayrshire,2025,stakeholder management,Management,7100.0,2,0.02339
+Ayrshire,2025,environmental management,Science,6500.0,1,0.02142
+Ayrshire,2025,renewable energy technologies,Engineering,6500.0,1,0.02142
+Ayrshire,2025,critical thinking,Transversal,6300.0,1,0.02076
+Ayrshire,2025,social work,Social care,6300.0,1,0.02076
+Ayrshire,2025,risk management,Finance,6200.0,1,0.02043
+Ayrshire,2025,building surveying,Construction,6133.33,2,0.02021
+Ayrshire,2025,site management,Construction,6133.33,2,0.02021
+Ayrshire,2025,Sage accounting software,Finance,3666.67,1,0.01208
+Ayrshire,2025,audit,Finance,3100.0,1,0.01021
+Ayrshire,2025,taxation,Finance,3100.0,1,0.01021
+Ayrshire,2025,inventory management,Logistics,2066.67,1,0.00681
+Ayrshire,2025,manage staff,Management,2066.67,1,0.00681
+Ayrshire,2025,carpentry,Construction,1875.0,1,0.00618
+Ayrshire,2025,construction,Construction,1666.67,1,0.00549
+Ayrshire,2025,leadership,Management,1666.67,1,0.00549
+Ayrshire,2025,customer service,Transversal,1450.0,1,0.00478
+Ayrshire,2025,operate cash register,Sales,1450.0,1,0.00478
+Ayrshire,2025,serve food and drinks,Hospitality,1450.0,1,0.00478
+Ayrshire,2025,hotel management,Hospitality,1033.33,1,0.0034
+Ayrshire,2025,operations management,Management,1033.33,1,0.0034
+Ayrshire,2025,cook,Hospitality,850.0,1,0.0028
+Ayrshire,2025,food hygiene,Hospitality,850.0,1,0.0028
+Ayrshire,2026,childcare,Education,25200.0,1,0.07438
+Ayrshire,2026,financial reporting,Finance,22066.66,3,0.06513
+Ayrshire,2026,electrical engineering,Engineering,20400.0,2,0.06021
+Ayrshire,2026,bookkeeping,Finance,16733.33,2,0.04939
+Ayrshire,2026,use spreadsheets software,Digital,16733.33,2,0.04939
+Ayrshire,2026,read engineering drawings,Construction,14850.0,3,0.04383
+Ayrshire,2026,problem solving,Transversal,10200.0,2,0.03011
+Ayrshire,2026,computer-aided design,Engineering,9900.0,2,0.02922
+Ayrshire,2026,PLC programming,Engineering,9800.0,2,0.02893
+Ayrshire,2026,lean manufacturing,Engineering,9800.0,2,0.02893
+Ayrshire,2026,maintain mechanical equipment,Engineering,9800.0,2,0.02893
+Ayrshire,2026,Sage accounting software,Finance,8466.66,2,0.02499
+Ayrshire,2026,budgeting,Finance,8466.66,2,0.02499
+Ayrshire,2026,additional support needs,Education,8200.0,1,0.0242
+Ayrshire,2026,curriculum design,Education,8200.0,1,0.0242
+Ayrshire,2026,site management,Construction,8016.67,3,0.02366
+Ayrshire,2026,marketing,Sales,7800.0,2,0.02302
+Ayrshire,2026,attention to detail,Transversal,7733.33,1,0.02283
+Ayrshire,2026,health and safety regulations,Transversal,7600.0,1,0.02243
+Ayrshire,2026,audit,Finance,6800.0,1,0.02007
+Ayrshire,2026,taxation,Finance,6800.0,1,0.02007
+Ayrshire,2026,environmental management,Science,6400.0,1,0.01889
+Ayrshire,2026,project management,Management,6400.0,1,0.01889
+Ayrshire,2026,renewable energy technologies,Engineering,6400.0,1,0.01889
+Ayrshire,2026,building surveying,Construction,6266.67,2,0.0185
+Ayrshire,2026,carpentry,Construction,4950.0,1,0.01461
+Ayrshire,2026,cook,Hospitality,4500.0,1,0.01328
+Ayrshire,2026,food hygiene,Hospitality,4500.0,1,0.01328
+Ayrshire,2026,inventory management,Logistics,4333.33,1,0.01279
+Ayrshire,2026,manage staff,Management,4333.33,1,0.01279
+Ayrshire,2026,negotiation,Transversal,3900.0,2,0.01151
+Ayrshire,2026,presentation skills,Transversal,3900.0,2,0.01151
+Ayrshire,2026,sales techniques,Sales,3900.0,2,0.01151
+Ayrshire,2026,stakeholder management,Management,3900.0,2,0.01151
+Ayrshire,2026,plumbing,Construction,3500.0,1,0.01033
+Ayrshire,2026,construction,Construction,3133.33,2,0.00925
+Ayrshire,2026,critical thinking,Transversal,3133.33,1,0.00925
+Ayrshire,2026,interpersonal skills,Transversal,3133.33,1,0.00925
+Ayrshire,2026,leadership,Management,3133.33,2,0.00925
+Ayrshire,2026,social work,Social care,3133.33,1,0.00925
+Ayrshire,2026,hotel management,Hospitality,2166.67,1,0.0064
+Ayrshire,2026,operations management,Management,2166.67,1,0.0064
+Ayrshire,2026,customer service,Transversal,2100.0,1,0.0062
+Ayrshire,2026,operate cash register,Sales,2100.0,1,0.0062
+Ayrshire,2026,serve food and drinks,Hospitality,2100.0,1,0.0062
+Ayrshire,2026,communication,Transversal,1750.0,1,0.00517
+Edinburgh and South East Scotland,2025,financial reporting,Finance,28733.33,3,0.07872
+Edinburgh and South East Scotland,2025,patient care,Health,21800.0,2,0.05973
+Edinburgh and South East Scotland,2025,budgeting,Finance,18833.33,2,0.0516
+Edinburgh and South East Scotland,2025,infection control,Health,17233.33,2,0.04721
+Edinburgh and South East Scotland,2025,marketing,Sales,15100.0,2,0.04137
+Edinburgh and South East Scotland,2025,attention to detail,Transversal,12200.0,2,0.03342
+Edinburgh and South East Scotland,2025,bookkeeping,Finance,12200.0,2,0.03342
+Edinburgh and South East Scotland,2025,use spreadsheets software,Digital,12200.0,2,0.03342
+Edinburgh and South East Scotland,2025,safeguarding,Social care,11800.0,1,0.03233
+Edinburgh and South East Scotland,2025,database management systems,Digital,11000.0,1,0.03014
+Edinburgh and South East Scotland,2025,environmental management,Science,10700.0,1,0.02932
+Edinburgh and South East Scotland,2025,renewable energy technologies,Engineering,10700.0,1,0.02932
+Edinburgh and South East Scotland,2025,manage staff,Management,10466.67,2,0.02868
+Edinburgh and South East Scotland,2025,problem solving,Transversal,9400.0,2,0.02575
+Edinburgh and South East Scotland,2025,customer service,Transversal,8850.0,1,0.02425
+Edinburgh and South East Scotland,2025,serve food and drinks,Hospitality,8850.0,1,0.02425
+Edinburgh and South East Scotland,2025,electrical engineering,Engineering,8666.66,1,0.02374
+Edinburgh and South East Scotland,2025,communication,Transversal,8233.34,2,0.02256
+Edinburgh and South East Scotland,2025,negotiation,Transversal,7550.0,2,0.02068
+Edinburgh and South East Scotland,2025,sales techniques,Sales,7550.0,2,0.02068
+Edinburgh and South East Scotland,2025,Sage accounting software,Finance,6533.33,1,0.0179
+Edinburgh and South East Scotland,2025,inventory management,Logistics,6066.67,1,0.01662
+Edinburgh and South East Scotland,2025,PLC programming,Engineering,6000.0,1,0.01644
+Edinburgh and South East Scotland,2025,lean manufacturing,Engineering,6000.0,1,0.01644
+Edinburgh and South East Scotland,2025,maintain mechanical equipment,Engineering,6000.0,1,0.01644
+Edinburgh and South East Scotland,2025,computer-aided design,Engineering,5700.0,1,0.01562
+Edinburgh and South East Scotland,2025,read engineering drawings,Construction,5700.0,1,0.01562
+Edinburgh and South East Scotland,2025,hotel management,Hospitality,5233.33,2,0.01434
+Edinburgh and South East Scotland,2025,operations management,Management,5233.33,2,0.01434
+Edinburgh and South East Scotland,2025,Python (computer programming),Digital,5066.67,1,0.01388
+Edinburgh and South East Scotland,2025,teamwork,Transversal,5066.67,1,0.01388
+Edinburgh and South East Scotland,2025,audit,Finance,4950.0,1,0.01356
+Edinburgh and South East Scotland,2025,taxation,Finance,4950.0,1,0.01356
+Edinburgh and South East Scotland,2025,cook,Hospitality,4650.0,1,0.01274
+Edinburgh and South East Scotland,2025,food hygiene,Hospitality,4650.0,1,0.01274
+Edinburgh and South East Scotland,2025,SQL,Digital,3666.67,1,0.01005
+Edinburgh and South East Scotland,2025,written communication,Transversal,3666.67,1,0.01005
+Edinburgh and South East Scotland,2025,childcare,Education,3400.0,1,0.00932
+Edinburgh and South East Scotland,2025,first aid,Health,2800.0,1,0.00767
+Edinburgh and South East Scotland,2025,mental health,Health,2800.0,1,0.00767
+Edinburgh and South East Scotland,2025,additional support needs,Education,2600.0,1,0.00712
+Edinburgh and South East Scotland,2025,curriculum design,Education,2600.0,1,0.00712
+Edinburgh and South East Scotland,2025,presentation skills,Transversal,2000.0,1,0.00548
+Edinburgh and South East Scotland,2025,stakeholder management,Management,2000.0,1,0.00548
+Edinburgh and South East Scotland,2025,critical thinking,Transversal,1866.67,1,0.00511
+Edinburgh and South East Scotland,2025,interpersonal skills,Transversal,1866.67,1,0.00511
+Edinburgh and South East Scotland,2025,social work,Social care,1866.67,1,0.00511
+Edinburgh and South East Scotland,2026,patient care,Health,29400.0,2,0.06949
+Edinburgh and South East Scotland,2026,safeguarding,Social care,20800.0,1,0.04916
+Edinburgh and South East Scotland,2026,infection control,Health,19600.0,2,0.04632
+Edinburgh and South East Scotland,2026,childcare,Education,18533.34,1,0.0438
+Edinburgh and South East Scotland,2026,marketing,Sales,18333.33,2,0.04333
+Edinburgh and South East Scotland,2026,financial reporting,Finance,18033.34,3,0.04262
+Edinburgh and South East Scotland,2026,electrical engineering,Engineering,14666.66,1,0.03466
+Edinburgh and South East Scotland,2026,budgeting,Finance,13766.67,2,0.03254
+Edinburgh and South East Scotland,2026,bookkeeping,Finance,13500.0,2,0.03191
+Edinburgh and South East Scotland,2026,use spreadsheets software,Digital,13500.0,2,0.03191
+Edinburgh and South East Scotland,2026,critical thinking,Transversal,13400.0,1,0.03167
+Edinburgh and South East Scotland,2026,social work,Social care,13400.0,1,0.03167
+Edinburgh and South East Scotland,2026,communication,Transversal,12066.67,3,0.02852
+Edinburgh and South East Scotland,2026,problem solving,Transversal,11833.33,2,0.02797
+Edinburgh and South East Scotland,2026,inventory management,Logistics,11800.0,2,0.02789
+Edinburgh and South East Scotland,2026,manage staff,Management,11800.0,2,0.02789
+Edinburgh and South East Scotland,2026,additional support needs,Education,9266.67,1,0.0219
+Edinburgh and South East Scotland,2026,negotiation,Transversal,9166.67,2,0.02167
+Edinburgh and South East Scotland,2026,sales techniques,Sales,9166.67,2,0.02167
+Edinburgh and South East Scotland,2026,computer-aided design,Engineering,9066.67,1,0.02143
+Edinburgh and South East Scotland,2026,health and safety regulations,Transversal,9066.67,1,0.02143
+Edinburgh and South East Scotland,2026,read engineering drawings,Construction,9066.67,1,0.02143
+Edinburgh and South East Scotland,2026,PLC programming,Engineering,7866.67,1,0.01859
+Edinburgh and South East Scotland,2026,lean manufacturing,Engineering,7866.67,1,0.01859
+Edinburgh and South East Scotland,2026,maintain mechanical equipment,Engineering,7866.67,1,0.01859
+Edinburgh and South East Scotland,2026,database management systems,Digital,6800.0,1,0.01607
+Edinburgh and South East Scotland,2026,hotel management,Hospitality,5900.0,2,0.01394
+Edinburgh and South East Scotland,2026,operations management,Management,5900.0,2,0.01394
+Edinburgh and South East Scotland,2026,cook,Hospitality,5600.0,1,0.01324
+Edinburgh and South East Scotland,2026,food hygiene,Hospitality,5600.0,1,0.01324
+Edinburgh and South East Scotland,2026,Python (computer programming),Digital,4500.0,1,0.01064
+Edinburgh and South East Scotland,2026,risk management,Finance,4266.67,1,0.01008
+Edinburgh and South East Scotland,2026,curriculum design,Education,4200.0,1,0.00993
+Edinburgh and South East Scotland,2026,Sage accounting software,Finance,4066.67,1,0.00961
+Edinburgh and South East Scotland,2026,first aid,Health,4000.0,1,0.00945
+Edinburgh and South East Scotland,2026,mental health,Health,4000.0,1,0.00945
+Edinburgh and South East Scotland,2026,customer service,Transversal,3300.0,1,0.0078
+Edinburgh and South East Scotland,2026,operate cash register,Sales,3300.0,1,0.0078
+Edinburgh and South East Scotland,2026,serve food and drinks,Hospitality,3300.0,1,0.0078
+Edinburgh and South East Scotland,2026,environmental management,Science,3100.0,1,0.00733
+Edinburgh and South East Scotland,2026,renewable energy technologies,Engineering,3100.0,1,0.00733
+Edinburgh and South East Scotland,2026,presentation skills,Transversal,2766.67,1,0.00654
+Edinburgh and South East Scotland,2026,stakeholder management,Management,2766.67,1,0.00654
+Edinburgh and South East Scotland,2026,SQL,Digital,2266.67,1,0.00536
+Edinburgh and South East Scotland,2026,written communication,Transversal,2266.67,1,0.00536
+Edinburgh and South East Scotland,2026,audit,Finance,2133.33,1,0.00504
+Edinburgh and South East Scotland,2026,taxation,Finance,2133.33,1,0.00504
+Edinburgh and South East Scotland,2026,leadership,Management,2000.0,1,0.00473
+Edinburgh and South East Scotland,2026,nursing,Health,2000.0,1,0.00473
+Edinburgh and South East Scotland,2026,attention to detail,Transversal,1000.0,1,0.00236
+Forth Valley,2025,electrical engineering,Engineering,16000.0,1,0.05642
+Forth Valley,2025,patient care,Health,12900.0,1,0.04549
+Forth Valley,2025,read engineering drawings,Construction,10716.67,2,0.03779
+Forth Valley,2025,site management,Construction,10583.33,2,0.03732
+Forth Valley,2025,first aid,Health,10000.0,1,0.03527
+Forth Valley,2025,mental health,Health,10000.0,1,0.03527
+Forth Valley,2025,lean manufacturing,Engineering,9200.0,1,0.03244
+Forth Valley,2025,maintain mechanical equipment,Engineering,9200.0,1,0.03244
+Forth Valley,2025,inventory management,Logistics,9000.0,1,0.03174
+Forth Valley,2025,manage staff,Management,9000.0,1,0.03174
+Forth Valley,2025,infection control,Health,8600.0,1,0.03033
+Forth Valley,2025,building surveying,Construction,8533.33,1,0.03009
+Forth Valley,2025,computer-aided design,Engineering,8466.67,1,0.02986
+Forth Valley,2025,health and safety regulations,Transversal,8466.67,1,0.02986
+Forth Valley,2025,communication,Transversal,8216.67,3,0.02898
+Forth Valley,2025,business intelligence,Digital,7866.67,1,0.02774
+Forth Valley,2025,machine learning,Digital,7866.67,1,0.02774
+Forth Valley,2025,additional support needs,Education,7333.33,1,0.02586
+Forth Valley,2025,curriculum design,Education,7333.33,1,0.02586
+Forth Valley,2025,marketing,Sales,6600.0,1,0.02327
+Forth Valley,2025,bookkeeping,Finance,5600.0,1,0.01975
+Forth Valley,2025,database management systems,Digital,5600.0,1,0.01975
+Forth Valley,2025,use spreadsheets software,Digital,5600.0,1,0.01975
+Forth Valley,2025,cyber security,Digital,5400.0,1,0.01904
+Forth Valley,2025,manage ICT network,Digital,5400.0,1,0.01904
+Forth Valley,2025,provide ICT support,Digital,5400.0,1,0.01904
+Forth Valley,2025,hotel management,Hospitality,4500.0,1,0.01587
+Forth Valley,2025,operations management,Management,4500.0,1,0.01587
+Forth Valley,2025,construction,Construction,4266.67,1,0.01505
+Forth Valley,2025,leadership,Management,4266.67,1,0.01505
+Forth Valley,2025,plumbing,Construction,4100.0,1,0.01446
+Forth Valley,2025,web development,Digital,4000.0,1,0.01411
+Forth Valley,2025,data analytics,Digital,3933.33,1,0.01387
+Forth Valley,2025,statistics,Science,3933.33,1,0.01387
+Forth Valley,2025,negotiation,Transversal,3300.0,1,0.01164
+Forth Valley,2025,presentation skills,Transversal,3300.0,1,0.01164
+Forth Valley,2025,sales techniques,Sales,3300.0,1,0.01164
+Forth Valley,2025,stakeholder management,Management,3300.0,1,0.01164
+Forth Valley,2025,agile project management,Digital,2666.67,1,0.0094
+Forth Valley,2025,carpentry,Construction,2250.0,1,0.00793
+Forth Valley,2025,SQL,Digital,1866.67,1,0.00658
+Forth Valley,2025,written communication,Transversal,1866.67,1,0.00658
+Forth Valley,2025,Sage accounting software,Finance,1466.67,1,0.00517
+Forth Valley,2025,budgeting,Finance,1466.67,1,0.00517
+Forth Valley,2025,financial reporting,Finance,1466.67,1,0.00517
+Forth Valley,2025,JavaScript,Digital,1333.33,1,0.0047
+Forth Valley,2025,Python (computer programming),Digital,1200.0,1,0.00423
+Forth Valley,2025,problem solving,Transversal,1200.0,1,0.00423
+Forth Valley,2025,teamwork,Transversal,1200.0,1,0.00423
+Forth Valley,2026,problem solving,Transversal,19833.33,2,0.0568
+Forth Valley,2026,safeguarding,Social care,18200.0,1,0.05212
+Forth Valley,2026,business intelligence,Digital,15500.0,1,0.04439
+Forth Valley,2026,Python (computer programming),Digital,15100.0,1,0.04325
+Forth Valley,2026,patient care,Health,14200.0,1,0.04067
+Forth Valley,2026,read engineering drawings,Construction,12500.0,2,0.0358
+Forth Valley,2026,lean manufacturing,Engineering,11700.0,1,0.03351
+Forth Valley,2026,maintain mechanical equipment,Engineering,11700.0,1,0.03351
+Forth Valley,2026,communication,Transversal,10908.33,3,0.03124
+Forth Valley,2026,cyber security,Digital,10333.33,1,0.02959
+Forth Valley,2026,manage ICT network,Digital,10333.33,1,0.02959
+Forth Valley,2026,provide ICT support,Digital,10333.33,1,0.02959
+Forth Valley,2026,database management systems,Digital,9900.0,1,0.02835
+Forth Valley,2026,infection control,Health,9466.67,1,0.02711
+Forth Valley,2026,electrical engineering,Engineering,9466.66,1,0.02711
+Forth Valley,2026,web development,Digital,9200.0,1,0.02635
+Forth Valley,2026,marketing,Sales,8666.67,1,0.02482
+Forth Valley,2026,computer-aided design,Engineering,8300.0,1,0.02377
+Forth Valley,2026,data analytics,Digital,7750.0,1,0.0222
+Forth Valley,2026,statistics,Science,7750.0,1,0.0222
+Forth Valley,2026,site management,Construction,7475.0,2,0.02141
+Forth Valley,2026,inventory management,Logistics,6600.0,1,0.0189
+Forth Valley,2026,manage staff,Management,6600.0,1,0.0189
+Forth Valley,2026,agile project management,Digital,6133.33,1,0.01757
+Forth Valley,2026,plumbing,Construction,5750.0,1,0.01647
+Forth Valley,2026,building surveying,Construction,4600.0,1,0.01317
+Forth Valley,2026,attention to detail,Transversal,4533.33,1,0.01298
+Forth Valley,2026,bookkeeping,Finance,4533.33,1,0.01298
+Forth Valley,2026,use spreadsheets software,Digital,4533.33,1,0.01298
+Forth Valley,2026,first aid,Health,4400.0,1,0.0126
+Forth Valley,2026,mental health,Health,4400.0,1,0.0126
+Forth Valley,2026,additional support needs,Education,4333.33,1,0.01241
+Forth Valley,2026,curriculum design,Education,4333.33,1,0.01241
+Forth Valley,2026,negotiation,Transversal,4333.33,1,0.01241
+Forth Valley,2026,presentation skills,Transversal,4333.33,1,0.01241
+Forth Valley,2026,sales techniques,Sales,4333.33,1,0.01241
+Forth Valley,2026,stakeholder management,Management,4333.33,1,0.01241
+Forth Valley,2026,carpentry,Construction,4200.0,1,0.01203
+Forth Valley,2026,Sage accounting software,Finance,4000.0,1,0.01146
+Forth Valley,2026,budgeting,Finance,4000.0,1,0.01146
+Forth Valley,2026,financial reporting,Finance,4000.0,1,0.01146
+Forth Valley,2026,SQL,Digital,3300.0,1,0.00945
+Forth Valley,2026,hotel management,Hospitality,3300.0,1,0.00945
+Forth Valley,2026,operations management,Management,3300.0,1,0.00945
+Forth Valley,2026,written communication,Transversal,3300.0,1,0.00945
+Forth Valley,2026,JavaScript,Digital,3066.67,1,0.00878
+Glasgow City Region,2025,childcare,Education,27400.0,1,0.16417
+Glasgow City Region,2025,electrical engineering,Engineering,17466.66,1,0.10465
+Glasgow City Region,2025,safeguarding,Social care,16400.0,2,0.09826
+Glasgow City Region,2025,building surveying,Construction,11700.0,1,0.0701
+Glasgow City Region,2025,site management,Construction,11700.0,1,0.0701
+Glasgow City Region,2025,problem solving,Transversal,8733.33,1,0.05233
+Glasgow City Region,2025,curriculum design,Education,7300.0,1,0.04374
+Glasgow City Region,2025,PLC programming,Engineering,6933.33,1,0.04154
+Glasgow City Region,2025,lean manufacturing,Engineering,6933.33,1,0.04154
+Glasgow City Region,2025,maintain mechanical equipment,Engineering,6933.33,1,0.04154
+Glasgow City Region,2025,inventory management,Logistics,4600.0,1,0.02756
+Glasgow City Region,2025,manage staff,Management,4600.0,1,0.02756
+Glasgow City Region,2025,infection control,Health,4300.0,1,0.02576
+Glasgow City Region,2025,patient care,Health,4300.0,1,0.02576
+Glasgow City Region,2025,computer-aided design,Engineering,3266.67,1,0.01957
+Glasgow City Region,2025,health and safety regulations,Transversal,3266.67,1,0.01957
+Glasgow City Region,2025,read engineering drawings,Construction,3266.67,1,0.01957
+Glasgow City Region,2025,personal care,Health,3200.0,1,0.01917
+Glasgow City Region,2025,support people with disabilities,Social care,3200.0,1,0.01917
+Glasgow City Region,2025,hotel management,Hospitality,2300.0,1,0.01378
+Glasgow City Region,2025,operations management,Management,2300.0,1,0.01378
+Glasgow City Region,2025,environmental management,Science,2266.67,1,0.01358
+Glasgow City Region,2025,project management,Management,2266.67,1,0.01358
+Glasgow City Region,2025,renewable energy technologies,Engineering,2266.67,1,0.01358
+Glasgow City Region,2026,electrical engineering,Engineering,27200.0,1,0.14543
+Glasgow City Region,2026,childcare,Education,17600.0,1,0.0941
+Glasgow City Region,2026,additional support needs,Education,14466.67,2,0.07735
+Glasgow City Region,2026,safeguarding,Social care,12000.0,1,0.06416
+Glasgow City Region,2026,patient care,Health,9000.0,1,0.04812
+Glasgow City Region,2026,computer-aided design,Engineering,7933.33,1,0.04242
+Glasgow City Region,2026,health and safety regulations,Transversal,7933.33,1,0.04242
+Glasgow City Region,2026,read engineering drawings,Construction,7933.33,1,0.04242
+Glasgow City Region,2026,personal care,Health,7050.0,1,0.03769
+Glasgow City Region,2026,support people with disabilities,Social care,7050.0,1,0.03769
+Glasgow City Region,2026,building surveying,Construction,6133.33,1,0.03279
+Glasgow City Region,2026,site management,Construction,6133.33,1,0.03279
+Glasgow City Region,2026,infection control,Health,6000.0,1,0.03208
+Glasgow City Region,2026,curriculum design,Education,5666.67,1,0.0303
+Glasgow City Region,2026,environmental management,Science,5333.33,1,0.02852
+Glasgow City Region,2026,project management,Management,5333.33,1,0.02852
+Glasgow City Region,2026,renewable energy technologies,Engineering,5333.33,1,0.02852
+Glasgow City Region,2026,lean manufacturing,Engineering,5000.0,1,0.02673
+Glasgow City Region,2026,maintain mechanical equipment,Engineering,5000.0,1,0.02673
+Glasgow City Region,2026,inventory management,Logistics,3266.67,1,0.01747
+Glasgow City Region,2026,manage staff,Management,3266.67,1,0.01747
+Glasgow City Region,2026,construction,Construction,3066.67,1,0.0164
+Glasgow City Region,2026,leadership,Management,3066.67,1,0.0164
+Glasgow City Region,2026,communication,Transversal,3000.0,1,0.01604
+Glasgow City Region,2026,hotel management,Hospitality,1633.33,1,0.00873
+Glasgow City Region,2026,operations management,Management,1633.33,1,0.00873
+Highlands and Islands,2025,financial reporting,Finance,25133.33,3,0.09445
+Highlands and Islands,2025,database management systems,Digital,20250.0,1,0.0761
+Highlands and Islands,2025,read engineering drawings,Construction,19900.0,2,0.07478
+Highlands and Islands,2025,budgeting,Finance,18800.0,2,0.07065
+Highlands and Islands,2025,computer-aided design,Engineering,13900.0,1,0.05224
+Highlands and Islands,2025,marketing,Sales,13900.0,2,0.05224
+Highlands and Islands,2025,attention to detail,Transversal,13533.33,2,0.05086
+Highlands and Islands,2025,bookkeeping,Finance,13533.33,2,0.05086
+Highlands and Islands,2025,use spreadsheets software,Digital,13533.33,2,0.05086
+Highlands and Islands,2025,problem solving,Transversal,10733.33,2,0.04034
+Highlands and Islands,2025,Python (computer programming),Digital,9400.0,1,0.03533
+Highlands and Islands,2025,site management,Construction,8075.0,2,0.03035
+Highlands and Islands,2025,negotiation,Transversal,6950.0,2,0.02612
+Highlands and Islands,2025,sales techniques,Sales,6950.0,2,0.02612
+Highlands and Islands,2025,SQL,Digital,6750.0,1,0.02537
+Highlands and Islands,2025,risk management,Finance,6333.33,1,0.0238
+Highlands and Islands,2025,carpentry,Construction,6000.0,1,0.02255
+Highlands and Islands,2025,PLC programming,Engineering,5666.67,1,0.0213
+Highlands and Islands,2025,lean manufacturing,Engineering,5666.67,1,0.0213
+Highlands and Islands,2025,maintain mechanical equipment,Engineering,5666.67,1,0.0213
+Highlands and Islands,2025,building surveying,Construction,5600.0,1,0.02104
+Highlands and Islands,2025,plumbing,Construction,4950.0,1,0.0186
+Highlands and Islands,2025,Sage accounting software,Finance,4800.0,1,0.01804
+Highlands and Islands,2025,audit,Finance,3166.67,1,0.0119
+Highlands and Islands,2025,taxation,Finance,3166.67,1,0.0119
+Highlands and Islands,2025,construction,Construction,2800.0,1,0.01052
+Highlands and Islands,2025,leadership,Management,2800.0,1,0.01052
+Highlands and Islands,2025,electrical engineering,Engineering,2666.66,1,0.01002
+Highlands and Islands,2025,communication,Transversal,2475.0,1,0.0093
+Highlands and Islands,2025,environmental management,Science,1500.0,1,0.00564
+Highlands and Islands,2025,renewable energy technologies,Engineering,1500.0,1,0.00564
+Highlands and Islands,2026,bookkeeping,Finance,15600.0,2,0.07376
+Highlands and Islands,2026,use spreadsheets software,Digital,15600.0,2,0.07376
+Highlands and Islands,2026,read engineering drawings,Construction,13116.67,2,0.06202
+Highlands and Islands,2026,marketing,Sales,12833.33,2,0.06068
+Highlands and Islands,2026,carpentry,Construction,10050.0,1,0.04752
+Highlands and Islands,2026,financial reporting,Finance,9933.33,3,0.04697
+Highlands and Islands,2026,environmental management,Science,9200.0,1,0.0435
+Highlands and Islands,2026,project management,Management,9200.0,1,0.0435
+Highlands and Islands,2026,renewable energy technologies,Engineering,9200.0,1,0.0435
+Highlands and Islands,2026,database management systems,Digital,8250.0,1,0.03901
+Highlands and Islands,2026,electrical engineering,Engineering,7000.0,1,0.0331
+Highlands and Islands,2026,Python (computer programming),Digital,6800.0,1,0.03215
+Highlands and Islands,2026,budgeting,Finance,6800.0,2,0.03215
+Highlands and Islands,2026,problem solving,Transversal,6800.0,1,0.03215
+Highlands and Islands,2026,teamwork,Transversal,6800.0,1,0.03215
+Highlands and Islands,2026,negotiation,Transversal,6416.67,2,0.03034
+Highlands and Islands,2026,sales techniques,Sales,6416.67,2,0.03034
+Highlands and Islands,2026,site management,Construction,6083.33,2,0.02876
+Highlands and Islands,2026,attention to detail,Transversal,4400.0,1,0.0208
+Highlands and Islands,2026,building surveying,Construction,4333.33,1,0.02049
+Highlands and Islands,2026,presentation skills,Transversal,4066.67,1,0.01923
+Highlands and Islands,2026,stakeholder management,Management,4066.67,1,0.01923
+Highlands and Islands,2026,plumbing,Construction,3500.0,1,0.01655
+Highlands and Islands,2026,risk management,Finance,3133.33,1,0.01481
+Highlands and Islands,2026,computer-aided design,Engineering,3066.67,1,0.0145
+Highlands and Islands,2026,health and safety regulations,Transversal,3066.67,1,0.0145
+Highlands and Islands,2026,SQL,Digital,2750.0,1,0.013
+Highlands and Islands,2026,construction,Construction,2166.67,1,0.01024
+Highlands and Islands,2026,leadership,Management,2166.67,1,0.01024
+Highlands and Islands,2026,communication,Transversal,1750.0,1,0.00827
+Highlands and Islands,2026,audit,Finance,1566.67,1,0.00741
+Highlands and Islands,2026,taxation,Finance,1566.67,1,0.00741
+Highlands and Islands,2026,PLC programming,Engineering,1266.67,1,0.00599
+Highlands and Islands,2026,lean manufacturing,Engineering,1266.67,1,0.00599
+Highlands and Islands,2026,maintain mechanical equipment,Engineering,1266.67,1,0.00599
+South of Scotland,2025,building surveying,Construction,8466.67,1,0.12637
+South of Scotland,2025,site management,Construction,8466.67,1,0.12637
+South of Scotland,2025,additional support needs,Education,7200.0,1,0.10746
+South of Scotland,2025,curriculum design,Education,7200.0,1,0.10746
+South of Scotland,2025,childcare,Education,6800.0,1,0.10149
+South of Scotland,2025,inventory management,Logistics,5466.67,1,0.08159
+South of Scotland,2025,manage staff,Management,5466.67,1,0.08159
+South of Scotland,2025,construction,Construction,4233.33,1,0.06318
+South of Scotland,2025,leadership,Management,4233.33,1,0.06318
+South of Scotland,2025,hotel management,Hospitality,2733.33,1,0.0408
+South of Scotland,2025,operations management,Management,2733.33,1,0.0408
+South of Scotland,2025,critical thinking,Transversal,1333.33,1,0.0199
+South of Scotland,2025,interpersonal skills,Transversal,1333.33,1,0.0199
+South of Scotland,2025,social work,Social care,1333.33,1,0.0199
+South of Scotland,2026,childcare,Education,12533.34,1,0.16256
+South of Scotland,2026,curriculum design,Education,7900.0,1,0.10246
+South of Scotland,2026,building surveying,Construction,7466.67,1,0.09684
+South of Scotland,2026,site management,Construction,7466.67,1,0.09684
+South of Scotland,2026,critical thinking,Transversal,7066.67,1,0.09166
+South of Scotland,2026,interpersonal skills,Transversal,7066.67,1,0.09166
+South of Scotland,2026,social work,Social care,7066.67,1,0.09166
+South of Scotland,2026,additional support needs,Education,6266.67,1,0.08128
+South of Scotland,2026,construction,Construction,3733.33,1,0.04842
+South of Scotland,2026,leadership,Management,3733.33,1,0.04842
+South of Scotland,2026,inventory management,Logistics,2266.67,1,0.0294
+South of Scotland,2026,manage staff,Management,2266.67,1,0.0294
+South of Scotland,2026,hotel management,Hospitality,1133.33,1,0.0147
+South of Scotland,2026,operations management,Management,1133.33,1,0.0147
+Tayside,2025,bookkeeping,Finance,21900.0,2,0.07718
+Tayside,2025,use spreadsheets software,Digital,21900.0,2,0.07718
+Tayside,2025,safeguarding,Social care,21600.0,1,0.07612
+Tayside,2025,financial reporting,Finance,21433.33,3,0.07554
+Tayside,2025,budgeting,Finance,18300.0,2,0.06449
+Tayside,2025,building surveying,Construction,16633.33,2,0.05862
+Tayside,2025,site management,Construction,16633.33,2,0.05862
+Tayside,2025,marketing,Sales,13100.0,2,0.04617
+Tayside,2025,manage staff,Management,10300.0,1,0.0363
+Tayside,2025,first aid,Health,9266.67,1,0.03266
+Tayside,2025,mental health,Health,9266.67,1,0.03266
+Tayside,2025,Sage accounting software,Finance,8600.0,1,0.03031
+Tayside,2025,plumbing,Construction,7650.0,1,0.02696
+Tayside,2025,additional support needs,Education,7466.67,2,0.02631
+Tayside,2025,leadership,Management,7100.0,2,0.02502
+Tayside,2025,negotiation,Transversal,6550.0,2,0.02308
+Tayside,2025,sales techniques,Sales,6550.0,2,0.02308
+Tayside,2025,carpentry,Construction,6450.0,1,0.02273
+Tayside,2025,read engineering drawings,Construction,6450.0,1,0.02273
+Tayside,2025,childcare,Education,5333.34,1,0.0188
+Tayside,2025,hotel management,Hospitality,5150.0,1,0.01815
+Tayside,2025,operations management,Management,5150.0,1,0.01815
+Tayside,2025,curriculum design,Education,4800.0,1,0.01692
+Tayside,2025,patient care,Health,4700.0,1,0.01656
+Tayside,2025,nursing,Health,4633.33,1,0.01633
+Tayside,2025,infection control,Health,3133.33,1,0.01104
+Tayside,2025,risk management,Finance,3133.33,1,0.01104
+Tayside,2025,construction,Construction,2466.67,1,0.00869
+Tayside,2025,critical thinking,Transversal,1700.0,1,0.00599
+Tayside,2025,social work,Social care,1700.0,1,0.00599
+Tayside,2025,audit,Finance,1566.67,1,0.00552
+Tayside,2025,communication,Transversal,1566.67,1,0.00552
+Tayside,2025,taxation,Finance,1566.67,1,0.00552
+Tayside,2026,financial reporting,Finance,25100.0,3,0.09403
+Tayside,2026,building surveying,Construction,20233.33,2,0.07579
+Tayside,2026,site management,Construction,20233.33,2,0.07579
+Tayside,2026,budgeting,Finance,18233.33,2,0.0683
+Tayside,2026,infection control,Health,14300.0,1,0.05357
+Tayside,2026,patient care,Health,14300.0,1,0.05357
+Tayside,2026,safeguarding,Social care,12800.0,1,0.04795
+Tayside,2026,marketing,Sales,9600.0,2,0.03596
+Tayside,2026,first aid,Health,9533.33,1,0.03571
+Tayside,2026,mental health,Health,9533.33,1,0.03571
+Tayside,2026,leadership,Management,9233.34,2,0.03459
+Tayside,2026,Sage accounting software,Finance,9133.33,1,0.03421
+Tayside,2026,attention to detail,Transversal,8133.33,2,0.03047
+Tayside,2026,bookkeeping,Finance,8133.33,2,0.03047
+Tayside,2026,use spreadsheets software,Digital,8133.33,2,0.03047
+Tayside,2026,manage staff,Management,7700.0,1,0.02884
+Tayside,2026,risk management,Finance,6866.67,1,0.02572
+Tayside,2026,curriculum design,Education,6400.0,1,0.02397
+Tayside,2026,negotiation,Transversal,4800.0,2,0.01798
+Tayside,2026,sales techniques,Sales,4800.0,2,0.01798
+Tayside,2026,nursing,Health,4766.67,1,0.01786
+Tayside,2026,construction,Construction,4466.67,1,0.01673
+Tayside,2026,hotel management,Hospitality,3850.0,1,0.01442
+Tayside,2026,operations management,Management,3850.0,1,0.01442
+Tayside,2026,plumbing,Construction,3600.0,1,0.01349
+Tayside,2026,audit,Finance,3433.33,1,0.01286
+Tayside,2026,taxation,Finance,3433.33,1,0.01286
+Tayside,2026,childcare,Education,3333.34,1,0.01249
+Tayside,2026,additional support needs,Education,1666.67,1,0.00624
+Tayside,2026,critical thinking,Transversal,1600.0,1,0.00599
+Tayside,2026,interpersonal skills,Transversal,1600.0,1,0.00599
+Tayside,2026,social work,Social care,1600.0,1,0.00599
+Tayside,2026,carpentry,Construction,1275.0,1,0.00478
+Tayside,2026,read engineering drawings,Construction,1275.0,1,0.00478

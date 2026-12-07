@@ -1,0 +1,7 @@
+file,type,title,description,data
+01_top_gaps_scotland.png,figure,"Top gaps, All Scotland",12 skills most under-taught and 12 most over-taught relative to demand,sample/placeholder
+02_gap_heatmap.png,figure,Gap heatmap,Gap in percentage points for each skill group and region,sample/placeholder
+gap_index_scotland.csv,table,"Gap index, All Scotland",Gap per skill for Scotland as a whole,sample/placeholder
+test_results.txt,tests,Full pytest output,Every test with its result,real
+test_cases.csv,tests,Test cases,One row per test,real
+test_summary.csv,tests,Test summary,"Passed, failed and skipped counts",real
